@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-136688f",
-                         "title":  "Release build-16b2785: Create news Platform activity update — 2026-11-26 (16:...",
-                         "timestamp":  "2026-11-26T17:27:43Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-561ef5b",
                          "title":  "Create news Platform activity update — 2026-11-27 (01:10 UTC)",
                          "timestamp":  "2026-11-27T01:47:13Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-11-28T19:45:32Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-5fb89a5",
+                         "title":  "fix(router): give the SDK source-archive route its own read timeout (#967)",
+                         "timestamp":  "2026-11-28T20:30:42Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
