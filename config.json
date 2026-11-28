@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-561ef5b",
-                         "title":  "Create news Platform activity update — 2026-11-27 (01:10 UTC)",
-                         "timestamp":  "2026-11-27T01:47:13Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-a2c3649",
                          "title":  "Create news Platform activity update — 2026-11-27 (14:11 UTC)",
                          "timestamp":  "2026-11-27T15:10:26Z",
@@ -183,6 +176,13 @@
                          "version":  "build-5fb89a5",
                          "title":  "fix(router): give the SDK source-archive route its own read timeout (#967)",
                          "timestamp":  "2026-11-28T20:30:42Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-225fd05",
+                         "title":  "fix(router): re-apply the config when the slot is already correct (#970)",
+                         "timestamp":  "2026-11-28T21:16:34Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
