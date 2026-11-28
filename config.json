@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-988270c",
+                         "title":  "fix(platform): order release candidates, Meshy generations and Blender plugin...",
+                         "timestamp":  "2026-11-26T14:39:44Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-29eab07",
                          "title":  "fix(platform): read the Meshy finish time via DateTimeOffset (#964)",
                          "timestamp":  "2026-11-26T15:29:55Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-11-28T15:46:45Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-632a69b",
-                         "title":  "Create news Platform activity update — 2026-11-28 (18:21 UTC)",
-                         "timestamp":  "2026-11-28T18:35:55Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
