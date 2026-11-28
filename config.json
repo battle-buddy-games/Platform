@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-29eab07",
-                         "title":  "fix(platform): read the Meshy finish time via DateTimeOffset (#964)",
-                         "timestamp":  "2026-11-26T15:29:55Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-16b2785",
                          "title":  "Create news Platform activity update — 2026-11-26 (16:09 UTC)",
                          "timestamp":  "2026-11-26T17:03:01Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-11-28T18:35:55Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-7f640c2",
+                         "title":  "fix(chat): hide the whole rail row when the chat header is collapsed (#966)",
+                         "timestamp":  "2026-11-28T19:05:03Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
