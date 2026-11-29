@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-44f2669",
-                         "title":  "Create news Platform activity update — 2026-11-27 (16:12 UTC)",
-                         "timestamp":  "2026-11-27T17:10:22Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-b7c3eca",
                          "title":  "Release build-44f2669: Create news Platform activity update — 2026-11-27 (16:...",
                          "timestamp":  "2026-11-27T17:27:13Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-11-28T22:36:42Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-e2dfd23",
+                         "title":  "Create news Weekly development heartbeat — 2026-11-16",
+                         "timestamp":  "2026-11-29T00:58:46Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
