@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-c4a5155",
+                         "title":  "Release build-6204791: Create news Platform activity update — 2026-11-27 (19:...",
+                         "timestamp":  "2026-11-27T19:54:35Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-9a58227",
                          "title":  "Create news Platform activity update — 2026-11-27 (20:12 UTC)",
                          "timestamp":  "2026-11-27T21:04:01Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-11-29T14:47:27Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-b7f0aa7",
-                         "title":  "Create news Platform activity update — 2026-11-29 (21:30 UTC)",
-                         "timestamp":  "2026-11-29T21:39:37Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
