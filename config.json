@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-c83cfda",
-                         "title":  "Create news Daily development heartbeat — 2026-11-27",
-                         "timestamp":  "2026-11-28T01:17:26Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-aebae21",
                          "title":  "Create news Platform activity update — 2026-11-28 (02:14 UTC)",
                          "timestamp":  "2026-11-28T02:25:17Z",
@@ -183,6 +176,13 @@
                          "version":  "build-0b9bb0d",
                          "title":  "Create news Platform activity update — 2026-11-30 (12:38 UTC)",
                          "timestamp":  "2026-11-30T13:38:01Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-f54aae7",
+                         "title":  "feat(chat): modern visual refresh of the chat surface (#973)",
+                         "timestamp":  "2026-11-30T15:15:34Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
