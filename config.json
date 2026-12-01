@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-89f7fcb",
-                         "title":  "Create news Platform activity update — 2026-11-28 (03:19 UTC)",
-                         "timestamp":  "2026-11-28T03:55:30Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-0a7084e",
                          "title":  "Create news Platform activity update — 2026-11-28 (15:21 UTC)",
                          "timestamp":  "2026-11-28T15:46:45Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-11-30T23:32:44Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-d935e68",
+                         "title":  "fix(platform): repair six stale qualification tests and the mirrored-envelope...",
+                         "timestamp":  "2026-12-01T01:46:30Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
