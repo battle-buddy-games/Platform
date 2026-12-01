@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-7f640c2",
+                         "title":  "fix(chat): hide the whole rail row when the chat header is collapsed (#966)",
+                         "timestamp":  "2026-11-28T19:05:03Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-9becf00",
                          "title":  "Release build-632a69b: Create news Platform activity update — 2026-11-28 (18:...",
                          "timestamp":  "2026-11-28T19:45:32Z",
@@ -176,13 +183,6 @@
                          "version":  "build-effd917",
                          "title":  "fix(platform): repair six stale qualification tests and the mirrored-envelope...",
                          "timestamp":  "2026-12-01T19:37:51Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-79565b2",
-                         "title":  "fix(platform): give a dedicated server 90s, not 12s, to bind after deploy (#983)",
-                         "timestamp":  "2026-12-01T20:42:12Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
