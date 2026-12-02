@@ -184,7 +184,7 @@
                          "title":  "fix(startup): stop pre-migrate Ensures colliding with AddDocumentationPlatfor...",
                          "timestamp":  "2026-12-02T13:11:31Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
