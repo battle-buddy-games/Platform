@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-5fb89a5",
-                         "title":  "fix(router): give the SDK source-archive route its own read timeout (#967)",
-                         "timestamp":  "2026-11-28T20:30:42Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-225fd05",
                          "title":  "fix(router): re-apply the config when the slot is already correct (#970)",
                          "timestamp":  "2026-11-28T21:16:34Z",
@@ -183,6 +176,13 @@
                          "version":  "build-5dacca9",
                          "title":  "fix(platform): size the SDK source-archive download timeout for the largest r...",
                          "timestamp":  "2026-12-01T21:56:50Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-3f8fa18",
+                         "title":  "fix(ci): bound the PR compile gate\u0027s build so its retry can run (#985)",
+                         "timestamp":  "2026-12-01T23:37:03Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
