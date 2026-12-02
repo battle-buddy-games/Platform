@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e2dfd23",
-                         "title":  "Create news Weekly development heartbeat — 2026-11-16",
-                         "timestamp":  "2026-11-29T00:58:46Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-f986358",
                          "title":  "Create news Platform activity update — 2026-11-29 (01:27 UTC)",
                          "timestamp":  "2026-11-29T02:24:59Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-02T08:52:31Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-e5806db",
+                         "title":  "feat(servers): auto-redeploy a develop server that fell behind or failed (#989)",
+                         "timestamp":  "2026-12-02T09:13:09Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
