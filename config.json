@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-fe8f91a",
-                         "title":  "Create news Platform activity update — 2026-11-29 (02:27 UTC)",
-                         "timestamp":  "2026-11-29T02:43:01Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-fc7c4e0",
                          "title":  "Create news Platform activity update — 2026-11-29 (14:29 UTC)",
                          "timestamp":  "2026-11-29T14:47:27Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-02T11:59:30Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-65c32e9",
+                         "title":  "fix(startup): stop pre-migrate Ensures colliding with AddDocumentationPlatfor...",
+                         "timestamp":  "2026-12-02T13:11:31Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
