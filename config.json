@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-225fd05",
+                         "title":  "fix(router): re-apply the config when the slot is already correct (#970)",
+                         "timestamp":  "2026-11-28T21:16:34Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-a741d82",
                          "title":  "Create news Platform activity update — 2026-11-28 (22:26 UTC)",
                          "timestamp":  "2026-11-28T22:36:42Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-01T23:37:03Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-1305c3f",
-                         "title":  "test(e2e): re-point the Playwright chat specs at the Blazor islands (#987)",
-                         "timestamp":  "2026-12-02T01:15:00Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
