@@ -184,7 +184,7 @@
                          "title":  "fix(servers): ensure NSSM log redirection on every deploy (#992)",
                          "timestamp":  "2026-12-02T14:19:24Z",
                          "environment":  "production",
-                         "status":  "deployed"
+                         "status":  "deploying"
                      }
                  ]
 }
