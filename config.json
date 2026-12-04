@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-0b9bb0d",
+                         "title":  "Create news Platform activity update — 2026-11-30 (12:38 UTC)",
+                         "timestamp":  "2026-11-30T13:38:01Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-f54aae7",
                          "title":  "feat(chat): modern visual refresh of the chat surface (#973)",
                          "timestamp":  "2026-11-30T15:15:34Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-04T15:40:52Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-63afc1e",
-                         "title":  "Create news Platform activity update — 2026-12-04 (17:59 UTC)",
-                         "timestamp":  "2026-12-04T18:19:51Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
