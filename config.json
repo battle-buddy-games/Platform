@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-53544f1",
+                         "title":  "Create news Platform activity update — 2026-12-01 (16:42 UTC)",
+                         "timestamp":  "2026-12-01T17:25:38Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-effd917",
                          "title":  "fix(platform): repair six stale qualification tests and the mirrored-envelope...",
                          "timestamp":  "2026-12-01T19:37:51Z",
@@ -176,13 +183,6 @@
                          "version":  "build-464acd8",
                          "title":  "perf(chat): follow harness launches by id and speed up transcript updates (#997)",
                          "timestamp":  "2026-12-05T04:10:11Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-eb36769",
-                         "title":  "Release build-464acd8: perf(chat): follow harness launches by id and speed up...",
-                         "timestamp":  "2026-12-05T04:48:40Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
