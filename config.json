@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-effd917",
+                         "title":  "fix(platform): repair six stale qualification tests and the mirrored-envelope...",
+                         "timestamp":  "2026-12-01T19:37:51Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-79565b2",
                          "title":  "fix(platform): give a dedicated server 90s, not 12s, to bind after deploy (#983)",
                          "timestamp":  "2026-12-01T20:42:12Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-05T04:48:40Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-4635aeb",
-                         "title":  "Create news Platform activity update — 2026-12-05 (18:03 UTC)",
-                         "timestamp":  "2026-12-05T18:57:36Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
