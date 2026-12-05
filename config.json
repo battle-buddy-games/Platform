@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-5dacca9",
-                         "title":  "fix(platform): size the SDK source-archive download timeout for the largest r...",
-                         "timestamp":  "2026-12-01T21:56:50Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-3f8fa18",
                          "title":  "fix(ci): bound the PR compile gate\u0027s build so its retry can run (#985)",
                          "timestamp":  "2026-12-01T23:37:03Z",
@@ -184,7 +177,14 @@
                          "title":  "Create news Platform activity update — 2026-12-05 (21:10 UTC)",
                          "timestamp":  "2026-12-05T21:50:51Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-3ccc52c",
+                         "title":  "feat(chat): run ordered harness queues with shared review (#999)",
+                         "timestamp":  "2026-12-05T22:28:55Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
