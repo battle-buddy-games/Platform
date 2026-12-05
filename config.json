@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-79565b2",
-                         "title":  "fix(platform): give a dedicated server 90s, not 12s, to bind after deploy (#983)",
-                         "timestamp":  "2026-12-01T20:42:12Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-5dacca9",
                          "title":  "fix(platform): size the SDK source-archive download timeout for the largest r...",
                          "timestamp":  "2026-12-01T21:56:50Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-05T18:57:36Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-ac96f44",
+                         "title":  "Create news Platform activity update — 2026-12-05 (21:10 UTC)",
+                         "timestamp":  "2026-12-05T21:50:51Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
