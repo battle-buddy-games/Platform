@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e5806db",
-                         "title":  "feat(servers): auto-redeploy a develop server that fell behind or failed (#989)",
-                         "timestamp":  "2026-12-02T09:13:09Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-2ba223d",
                          "title":  "Create news Platform activity update — 2026-12-02 (11:50 UTC)",
                          "timestamp":  "2026-12-02T11:59:30Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-06T01:05:32Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-e04316b",
+                         "title":  "Release build-f991115: Release build-f8f1074: feat(chat): connect launch cont...",
+                         "timestamp":  "2026-12-06T02:08:48Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
