@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-2ba223d",
+                         "title":  "Create news Platform activity update — 2026-12-02 (11:50 UTC)",
+                         "timestamp":  "2026-12-02T11:59:30Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-65c32e9",
                          "title":  "fix(startup): stop pre-migrate Ensures colliding with AddDocumentationPlatfor...",
                          "timestamp":  "2026-12-02T13:11:31Z",
@@ -176,13 +183,6 @@
                          "version":  "build-e04316b",
                          "title":  "Release build-f991115: Release build-f8f1074: feat(chat): connect launch cont...",
                          "timestamp":  "2026-12-06T02:08:48Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-9053b7f",
-                         "title":  "Create news Platform activity update — 2026-12-06 (02:16 UTC)",
-                         "timestamp":  "2026-12-06T02:50:57Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
