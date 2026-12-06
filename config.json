@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-1305c3f",
-                         "title":  "test(e2e): re-point the Playwright chat specs at the Blazor islands (#987)",
-                         "timestamp":  "2026-12-02T01:15:00Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-2dec183",
                          "title":  "fix(servers): treat a relay-hosted server\u0027s GameControl session as live (#988)",
                          "timestamp":  "2026-12-02T08:52:31Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-06T00:02:03Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-f8f1074",
+                         "title":  "feat(chat): connect launch context, queue review and transcript recovery (#1000)",
+                         "timestamp":  "2026-12-06T00:26:26Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
