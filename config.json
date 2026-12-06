@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-3f8fa18",
+                         "title":  "fix(ci): bound the PR compile gate\u0027s build so its retry can run (#985)",
+                         "timestamp":  "2026-12-01T23:37:03Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-1305c3f",
                          "title":  "test(e2e): re-point the Playwright chat specs at the Blazor islands (#987)",
                          "timestamp":  "2026-12-02T01:15:00Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-05T22:28:55Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-03469c3",
-                         "title":  "Create news Platform activity update — 2026-12-05 (23:15 UTC)",
-                         "timestamp":  "2026-12-06T00:02:03Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
