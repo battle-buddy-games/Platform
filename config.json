@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-2dec183",
+                         "title":  "fix(servers): treat a relay-hosted server\u0027s GameControl session as live (#988)",
+                         "timestamp":  "2026-12-02T08:52:31Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-e5806db",
                          "title":  "feat(servers): auto-redeploy a develop server that fell behind or failed (#989)",
                          "timestamp":  "2026-12-02T09:13:09Z",
@@ -176,13 +183,6 @@
                          "version":  "build-f8f1074",
                          "title":  "feat(chat): connect launch context, queue review and transcript recovery (#1000)",
                          "timestamp":  "2026-12-06T00:26:26Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-f991115",
-                         "title":  "Release build-f8f1074: feat(chat): connect launch context, queue review and t...",
-                         "timestamp":  "2026-12-06T01:05:32Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
