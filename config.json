@@ -184,7 +184,7 @@
                          "title":  "Release build-f8f1074: feat(chat): connect launch context, queue review and t...",
                          "timestamp":  "2026-12-06T01:05:32Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
