@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e20f2a8",
-                         "title":  "fix(servers): ensure NSSM log redirection on every deploy (#992)",
-                         "timestamp":  "2026-12-02T14:19:24Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-a6cf593",
                          "title":  "Create news Platform activity update — 2026-12-02 (20:51 UTC)",
                          "timestamp":  "2026-12-02T21:19:45Z",
@@ -183,6 +176,13 @@
                          "version":  "build-c778b25",
                          "title":  "Create news Platform activity update — 2026-12-06 (22:25 UTC)",
                          "timestamp":  "2026-12-06T22:40:23Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-3cf7a9c",
+                         "title":  "fix(deploy): supply a game server\u0027s GameControl credential on every deploy (#...",
+                         "timestamp":  "2026-12-07T22:42:09Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
