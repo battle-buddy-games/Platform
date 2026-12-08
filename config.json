@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-5627ed1",
-                         "title":  "fix(deploy): arm SCM failure actions so a dead service restarts itself",
-                         "timestamp":  "2026-12-03T14:23:02Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-480a7c0",
                          "title":  "fix(ci): promote a successful build record to ArtifactStatus.Available (#995)",
                          "timestamp":  "2026-12-04T15:40:52Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-08T01:39:03Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-6539c5c",
+                         "title":  "Create news Platform activity update — 2026-12-08 (20:31 UTC)",
+                         "timestamp":  "2026-12-08T21:08:12Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
