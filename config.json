@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-a6cf593",
-                         "title":  "Create news Platform activity update — 2026-12-02 (20:51 UTC)",
-                         "timestamp":  "2026-12-02T21:19:45Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-5627ed1",
                          "title":  "fix(deploy): arm SCM failure actions so a dead service restarts itself",
                          "timestamp":  "2026-12-03T14:23:02Z",
@@ -183,6 +176,13 @@
                          "version":  "build-3cf7a9c",
                          "title":  "fix(deploy): supply a game server\u0027s GameControl credential on every deploy (#...",
                          "timestamp":  "2026-12-07T22:42:09Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-e97a481",
+                         "title":  "Create news Platform activity update — 2026-12-07 (01:29 UTC)",
+                         "timestamp":  "2026-12-08T01:39:03Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
