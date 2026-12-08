@@ -20,7 +20,7 @@
     "cloudflareTunnels":  [
                               {
                                   "name":  "cloud",
-                                  "address":  "https://featured-nat-musician-philips.trycloudflare.com"
+                                  "address":  "https://design-findlaw-matter-container.trycloudflare.com"
                               },
                               {
                                   "name":  "local-cloud",
