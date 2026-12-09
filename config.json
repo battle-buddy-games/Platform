@@ -20,7 +20,7 @@
     "cloudflareTunnels":  [
                               {
                                   "name":  "cloud",
-                                  "address":  "https://design-findlaw-matter-container.trycloudflare.com"
+                                  "address":  "https://flat-views-publisher-paris.trycloudflare.com"
                               },
                               {
                                   "name":  "local-cloud",
