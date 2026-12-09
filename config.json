@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-480a7c0",
+                         "title":  "fix(ci): promote a successful build record to ArtifactStatus.Available (#995)",
+                         "timestamp":  "2026-12-04T15:40:52Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-63afc1e",
                          "title":  "Create news Platform activity update — 2026-12-04 (17:59 UTC)",
                          "timestamp":  "2026-12-04T18:19:51Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-08T21:08:12Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-9635a97",
-                         "title":  "fix(servers): stop a refused SCM start from failing a good deploy (#1005)",
-                         "timestamp":  "2026-12-09T19:43:35Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
