@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-4635aeb",
-                         "title":  "Create news Platform activity update — 2026-12-05 (18:03 UTC)",
-                         "timestamp":  "2026-12-05T18:57:36Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-ac96f44",
                          "title":  "Create news Platform activity update — 2026-12-05 (21:10 UTC)",
                          "timestamp":  "2026-12-05T21:50:51Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-10T17:54:16Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-cc7fd13",
+                         "title":  "fix(buddy-android): restore connectivity and self-update after tunnel rotatio...",
+                         "timestamp":  "2026-12-10T19:38:42Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
