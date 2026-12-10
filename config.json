@@ -47,20 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-464acd8",
-                         "title":  "perf(chat): follow harness launches by id and speed up transcript updates (#997)",
-                         "timestamp":  "2026-12-05T04:10:11Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-eb36769",
-                         "title":  "Release build-464acd8: perf(chat): follow harness launches by id and speed up...",
-                         "timestamp":  "2026-12-05T04:48:40Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-4635aeb",
                          "title":  "Create news Platform activity update — 2026-12-05 (18:03 UTC)",
                          "timestamp":  "2026-12-05T18:57:36Z",
@@ -183,6 +169,20 @@
                          "version":  "build-128556f",
                          "title":  "Create news Platform activity update — 2026-12-10 (15:29 UTC)",
                          "timestamp":  "2026-12-10T16:06:48Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-44a9f52",
+                         "title":  "fix(blazor): compile event directives instead of emitting them literally (#1014)",
+                         "timestamp":  "2026-12-10T16:45:58Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-d45e7b4",
+                         "title":  "fix(buddy-desktop): name the real reason when a workspace git verb is missing...",
+                         "timestamp":  "2026-12-10T17:54:16Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
