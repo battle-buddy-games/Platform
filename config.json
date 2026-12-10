@@ -20,7 +20,7 @@
     "cloudflareTunnels":  [
                               {
                                   "name":  "cloud",
-                                  "address":  "https://flat-views-publisher-paris.trycloudflare.com"
+                                  "address":  "https://trading-diane-canvas-benz.trycloudflare.com"
                               },
                               {
                                   "name":  "local-cloud",
