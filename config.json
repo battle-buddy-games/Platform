@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-eb36769",
-                         "title":  "Release build-464acd8: perf(chat): follow harness launches by id and speed up...",
-                         "timestamp":  "2026-12-05T04:48:40Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-4635aeb",
                          "title":  "Create news Platform activity update — 2026-12-05 (18:03 UTC)",
                          "timestamp":  "2026-12-05T18:57:36Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-10T16:45:58Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-d45e7b4",
+                         "title":  "fix(buddy-desktop): name the real reason when a workspace git verb is missing...",
+                         "timestamp":  "2026-12-10T17:54:16Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
