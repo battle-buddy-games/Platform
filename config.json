@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-464acd8",
-                         "title":  "perf(chat): follow harness launches by id and speed up transcript updates (#997)",
-                         "timestamp":  "2026-12-05T04:10:11Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-eb36769",
                          "title":  "Release build-464acd8: perf(chat): follow harness launches by id and speed up...",
                          "timestamp":  "2026-12-05T04:48:40Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-10T16:06:48Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-44a9f52",
+                         "title":  "fix(blazor): compile event directives instead of emitting them literally (#1014)",
+                         "timestamp":  "2026-12-10T16:45:58Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
