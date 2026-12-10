@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e42e63d",
-                         "title":  "Create news Platform activity update — 2026-12-05 (03:00 UTC)",
-                         "timestamp":  "2026-12-05T03:36:05Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-464acd8",
                          "title":  "perf(chat): follow harness launches by id and speed up transcript updates (#997)",
                          "timestamp":  "2026-12-05T04:10:11Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-10T01:53:10Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-128556f",
+                         "title":  "Create news Platform activity update — 2026-12-10 (15:29 UTC)",
+                         "timestamp":  "2026-12-10T16:06:48Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
