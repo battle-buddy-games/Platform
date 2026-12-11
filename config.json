@@ -47,6 +47,20 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-e04316b",
+                         "title":  "Release build-f991115: Release build-f8f1074: feat(chat): connect launch cont...",
+                         "timestamp":  "2026-12-06T02:08:48Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-9053b7f",
+                         "title":  "Create news Platform activity update — 2026-12-06 (02:16 UTC)",
+                         "timestamp":  "2026-12-06T02:50:57Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-a361ad6",
                          "title":  "Create news Platform activity update — 2026-12-06 (15:24 UTC)",
                          "timestamp":  "2026-12-06T15:44:08Z",
@@ -171,20 +185,6 @@
                          "timestamp":  "2026-12-11T11:20:08Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-fdef91e",
-                         "title":  "fix(sdk): publish source archives under a per-commit name (#1029)",
-                         "timestamp":  "2026-12-11T13:21:32Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-88fa981",
-                         "title":  "fix(sdk): treat a zero-length source archive as a cache miss (#1030)",
-                         "timestamp":  "2026-12-11T13:37:50Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
