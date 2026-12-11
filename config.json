@@ -184,7 +184,7 @@
                          "title":  "fix(harness): rank the relaunch target instead of taking the first self-decla...",
                          "timestamp":  "2026-12-11T15:24:13Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
