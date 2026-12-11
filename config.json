@@ -184,7 +184,7 @@
                          "title":  "feat(buddy-desktop): fetch, align, advance, worktree lifecycle and land in th...",
                          "timestamp":  "2026-12-11T19:37:14Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
