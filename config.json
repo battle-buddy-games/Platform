@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-3cf7a9c",
-                         "title":  "fix(deploy): supply a game server\u0027s GameControl credential on every deploy (#...",
-                         "timestamp":  "2026-12-07T22:42:09Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-e97a481",
                          "title":  "Create news Platform activity update — 2026-12-07 (01:29 UTC)",
                          "timestamp":  "2026-12-08T01:39:03Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-11T16:03:00Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-649240c",
+                         "title":  "feat(discord): gate guild messages on platform linkage, with a heavy channel ...",
+                         "timestamp":  "2026-12-11T16:51:47Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
