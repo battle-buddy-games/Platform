@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e97a481",
-                         "title":  "Create news Platform activity update — 2026-12-07 (01:29 UTC)",
-                         "timestamp":  "2026-12-08T01:39:03Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-6539c5c",
                          "title":  "Create news Platform activity update — 2026-12-08 (20:31 UTC)",
                          "timestamp":  "2026-12-08T21:08:12Z",
@@ -183,6 +176,13 @@
                          "version":  "build-649240c",
                          "title":  "feat(discord): gate guild messages on platform linkage, with a heavy channel ...",
                          "timestamp":  "2026-12-11T16:51:47Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-5687e31",
+                         "title":  "Role-sensitive navbar, Insider area, foldout menus, and official servers (#1035)",
+                         "timestamp":  "2026-12-11T18:17:01Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
