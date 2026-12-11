@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-f991115",
+                         "title":  "Release build-f8f1074: feat(chat): connect launch context, queue review and t...",
+                         "timestamp":  "2026-12-06T01:05:32Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-e04316b",
                          "title":  "Release build-f991115: Release build-f8f1074: feat(chat): connect launch cont...",
                          "timestamp":  "2026-12-06T02:08:48Z",
@@ -176,13 +183,6 @@
                          "version":  "build-62b3a91",
                          "title":  "feat(sdk): compose source archives ahead of the jobs that download them (#1025)",
                          "timestamp":  "2026-12-11T10:32:11Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-e33cf1c",
-                         "title":  "Create news Platform activity update — 2026-12-11 (10:34 UTC)",
-                         "timestamp":  "2026-12-11T11:20:08Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
