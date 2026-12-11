@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-03469c3",
+                         "title":  "Create news Platform activity update — 2026-12-05 (23:15 UTC)",
+                         "timestamp":  "2026-12-06T00:02:03Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-f8f1074",
                          "title":  "feat(chat): connect launch context, queue review and transcript recovery (#1000)",
                          "timestamp":  "2026-12-06T00:26:26Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-11T07:50:22Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-82d0123",
-                         "title":  "fix(chat): stop the Configure control failing silently when its island is abs...",
-                         "timestamp":  "2026-12-11T09:09:05Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
