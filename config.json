@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-f8f1074",
-                         "title":  "feat(chat): connect launch context, queue review and transcript recovery (#1000)",
-                         "timestamp":  "2026-12-06T00:26:26Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-f991115",
                          "title":  "Release build-f8f1074: feat(chat): connect launch context, queue review and t...",
                          "timestamp":  "2026-12-06T01:05:32Z",
@@ -184,7 +177,14 @@
                          "title":  "fix(chat): stop the Configure control failing silently when its island is abs...",
                          "timestamp":  "2026-12-11T09:09:05Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-62b3a91",
+                         "title":  "feat(sdk): compose source archives ahead of the jobs that download them (#1025)",
+                         "timestamp":  "2026-12-11T10:32:11Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
