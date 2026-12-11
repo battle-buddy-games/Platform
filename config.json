@@ -184,7 +184,7 @@
                          "title":  "fix(buddy-desktop): resolve the Git Tool against the workspace project root (...",
                          "timestamp":  "2026-12-11T05:58:57Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
