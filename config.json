@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-3ccc52c",
+                         "title":  "feat(chat): run ordered harness queues with shared review (#999)",
+                         "timestamp":  "2026-12-05T22:28:55Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-03469c3",
                          "title":  "Create news Platform activity update — 2026-12-05 (23:15 UTC)",
                          "timestamp":  "2026-12-06T00:02:03Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-11T05:58:57Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-4b6c8b6",
-                         "title":  "fix(sdk): never bank a source archive whose commit SHA is unknown (#1022)",
-                         "timestamp":  "2026-12-11T07:50:22Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
