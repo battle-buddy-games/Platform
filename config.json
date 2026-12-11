@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6539c5c",
-                         "title":  "Create news Platform activity update — 2026-12-08 (20:31 UTC)",
-                         "timestamp":  "2026-12-08T21:08:12Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-9635a97",
                          "title":  "fix(servers): stop a refused SCM start from failing a good deploy (#1005)",
                          "timestamp":  "2026-12-09T19:43:35Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-11T18:17:01Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-4a90ba6",
+                         "title":  "feat(buddy-desktop): fetch, align, advance, worktree lifecycle and land in th...",
+                         "timestamp":  "2026-12-11T19:37:14Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
