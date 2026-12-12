@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-b59625f",
+                         "title":  "Chat conversation list defaults to internal only (#1007)",
+                         "timestamp":  "2026-12-09T20:47:41Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-49d5a70",
                          "title":  "fix(blazor): serve content-addressed framework assets as immutable (#1009)",
                          "timestamp":  "2026-12-10T00:11:52Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-11T20:01:53Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-e61ef6a",
-                         "title":  "Create news Platform activity update — 2026-12-12 (10:49 UTC)",
-                         "timestamp":  "2026-12-12T11:21:51Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
