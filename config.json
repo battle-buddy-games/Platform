@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-4b6c8b6",
-                         "title":  "fix(sdk): never bank a source archive whose commit SHA is unknown (#1022)",
-                         "timestamp":  "2026-12-11T07:50:22Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-82d0123",
                          "title":  "fix(chat): stop the Configure control failing silently when its island is abs...",
                          "timestamp":  "2026-12-11T09:09:05Z",
@@ -183,6 +176,13 @@
                          "version":  "build-b53a239",
                          "title":  "fix(catalogue): drop the demo variant scope and improve catalogue browsing (#...",
                          "timestamp":  "2026-12-12T20:27:16Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-a3f246d",
+                         "title":  "fix(platform): gate nav items and playtest content by program membership (#1043)",
+                         "timestamp":  "2026-12-12T23:24:53Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
