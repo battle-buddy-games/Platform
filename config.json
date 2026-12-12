@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-db23c93",
-                         "title":  "fix(buddy-desktop): resolve the Git Tool against the workspace project root (...",
-                         "timestamp":  "2026-12-11T05:58:57Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-4b6c8b6",
                          "title":  "fix(sdk): never bank a source archive whose commit SHA is unknown (#1022)",
                          "timestamp":  "2026-12-11T07:50:22Z",
@@ -184,7 +177,14 @@
                          "title":  "Release build-d0c9cf7: ci(host): configure auto-logon from the repo that hold...",
                          "timestamp":  "2026-12-12T19:50:48Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-b53a239",
+                         "title":  "fix(catalogue): drop the demo variant scope and improve catalogue browsing (#...",
+                         "timestamp":  "2026-12-12T20:27:16Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
