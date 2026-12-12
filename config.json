@@ -47,6 +47,20 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-d899904",
+                         "title":  "fix(chat): load the compose-panels bridge before the file that mounts its isl...",
+                         "timestamp":  "2026-12-10T01:53:10Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-128556f",
+                         "title":  "Create news Platform activity update — 2026-12-10 (15:29 UTC)",
+                         "timestamp":  "2026-12-10T16:06:48Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-44a9f52",
                          "title":  "fix(blazor): compile event directives instead of emitting them literally (#1014)",
                          "timestamp":  "2026-12-10T16:45:58Z",
@@ -171,20 +185,6 @@
                          "timestamp":  "2026-12-12T14:12:48Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-e220f38",
-                         "title":  "Create news Platform activity update — 2026-12-12 (15:49 UTC)",
-                         "timestamp":  "2026-12-12T16:52:49Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-06f08d0",
-                         "title":  "Create news Platform activity update — 2026-12-12 (16:50 UTC)",
-                         "timestamp":  "2026-12-12T17:14:12Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
