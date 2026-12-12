@@ -184,7 +184,7 @@
                          "title":  "ci(host): configure auto-logon from the repo that holds the credential (#1042)",
                          "timestamp":  "2026-12-12T18:22:42Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
