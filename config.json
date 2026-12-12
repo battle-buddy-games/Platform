@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-d45e7b4",
-                         "title":  "fix(buddy-desktop): name the real reason when a workspace git verb is missing...",
-                         "timestamp":  "2026-12-10T17:54:16Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-cc7fd13",
                          "title":  "fix(buddy-android): restore connectivity and self-update after tunnel rotatio...",
                          "timestamp":  "2026-12-10T19:38:42Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-12T18:02:53Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-d0c9cf7",
+                         "title":  "ci(host): configure auto-logon from the repo that holds the credential (#1042)",
+                         "timestamp":  "2026-12-12T18:22:42Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
