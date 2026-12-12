@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-cc7fd13",
-                         "title":  "fix(buddy-android): restore connectivity and self-update after tunnel rotatio...",
-                         "timestamp":  "2026-12-10T19:38:42Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-db23c93",
                          "title":  "fix(buddy-desktop): resolve the Git Tool against the workspace project root (...",
                          "timestamp":  "2026-12-11T05:58:57Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-12T18:22:42Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-22c88a2",
+                         "title":  "Release build-d0c9cf7: ci(host): configure auto-logon from the repo that hold...",
+                         "timestamp":  "2026-12-12T19:50:48Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
