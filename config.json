@@ -184,7 +184,7 @@
                          "title":  "feat(nav): link partner-program chips, rework Servers and Forum dropdowns (#1...",
                          "timestamp":  "2026-12-13T20:37:57Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
