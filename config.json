@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e33cf1c",
-                         "title":  "Create news Platform activity update — 2026-12-11 (10:34 UTC)",
-                         "timestamp":  "2026-12-11T11:20:08Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-fdef91e",
                          "title":  "fix(sdk): publish source archives under a per-commit name (#1029)",
                          "timestamp":  "2026-12-11T13:21:32Z",
@@ -183,6 +176,13 @@
                          "version":  "build-faffc94",
                          "title":  "fix(sitemap): restore the nav-to-registry drift guard and declare the new are...",
                          "timestamp":  "2026-12-13T00:59:29Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-71786be",
+                         "title":  "Release build-faffc94: fix(sitemap): restore the nav-to-registry drift guard ...",
+                         "timestamp":  "2026-12-13T01:34:32Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
