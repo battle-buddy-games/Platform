@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-cf06b6e",
+                         "title":  "feat(discord): DM mode menu, platform-admin gating, and CI alert controls (#1...",
+                         "timestamp":  "2026-12-11T16:03:00Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-649240c",
                          "title":  "feat(discord): gate guild messages on platform linkage, with a heavy channel ...",
                          "timestamp":  "2026-12-11T16:51:47Z",
@@ -176,13 +183,6 @@
                          "version":  "build-904f686",
                          "title":  "feat(catalogue): scale the read path and sharpen the browse surfaces (#1051)",
                          "timestamp":  "2026-12-13T19:36:40Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-67ee4aa",
-                         "title":  "feat(nav): link partner-program chips, rework Servers and Forum dropdowns (#1...",
-                         "timestamp":  "2026-12-13T20:37:57Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
