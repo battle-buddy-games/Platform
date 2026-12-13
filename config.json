@@ -20,7 +20,7 @@
     "cloudflareTunnels":  [
                               {
                                   "name":  "cloud",
-                                  "address":  "https://fascinating-dui-multi-image.trycloudflare.com"
+                                  "address":  "https://jesus-rural-future-matched.trycloudflare.com"
                               },
                               {
                                   "name":  "local-cloud",
@@ -46,6 +46,13 @@
                               }
                           ],
     "releases":  [
+                     {
+                         "version":  "build-fdef91e",
+                         "title":  "fix(sdk): publish source archives under a per-commit name (#1029)",
+                         "timestamp":  "2026-12-11T13:21:32Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
                      {
                          "version":  "build-88fa981",
                          "title":  "fix(sdk): treat a zero-length source archive as a cache miss (#1030)",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-13T01:34:32Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-81de91a",
-                         "title":  "fix(nav): append the new areas after Servers instead of before Forum (#1048)",
-                         "timestamp":  "2026-12-13T16:49:11Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
