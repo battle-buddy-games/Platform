@@ -856,6 +856,16 @@ const LS_FAILURE_TUNNEL = 'portal_failureTunnel';
 // (via checkTunnelHealth()'s 30s periodic poll -- see LAST-CONFIRMED-ONLINE ANCHOR FIX below).
 const LS_LAST_LOCAL_SUCCESS_AT = 'portal_lastLocalSuccessAt';
 
+// In-memory copy of the same signal for THIS page session. Not subject to
+// getPersistedLastLocalSuccess()'s 2-hour ceiling: while a tab has been open and polling, its own
+// most recent success is the tightest lower bound on "last known good" that exists.
+let lastSessionSuccessAt = 0;
+
+// How old a signal may be before it stops counting as evidence. 2 hours is the ceiling every
+// other persisted signal here uses; the point is that an update that stopped being written is
+// not a claim about the platform's current state (see the MAX-LAST-KNOWN-GOOD note below).
+const SIGNAL_FRESHNESS_MS = 2 * 60 * 60 * 1000;
+
 // Get the latest release from config.json (for timer anchoring when platform is offline)
 function getLatestRelease() {
   if (!CONFIG || !CONFIG.releases || CONFIG.releases.length === 0) return null;
@@ -967,10 +977,11 @@ function updateLastConfirmedOnlineDisplay() {
   const el = document.getElementById('lastConfirmedOnline');
   if (!el) return;
 
+  // Same resolver showConnectionFailure() anchors the elapsed timer to, so this line and the
+  // timer can never disagree -- and neither can quote a source that has stopped being produced
+  // (2026-12-13: a raw HEALTH_STATUS.lastOnlineAt fallback here is what printed "Oct 27").
   const anchorMs = (connectionFailureDetected && updatingStartTime) ? updatingStartTime : null;
-  const displayMs = anchorMs || (HEALTH_STATUS && HEALTH_STATUS.lastOnlineAt
-    ? new Date(HEALTH_STATUS.lastOnlineAt).getTime()
-    : NaN);
+  const displayMs = anchorMs || resolveLastKnownOnline().at;
 
   if (!isNaN(displayMs) && displayMs) {
     el.textContent = 'Last confirmed online: ' + formatReleaseTime(displayMs);
@@ -1051,6 +1062,7 @@ function clearPersistedFailure() {
 // detected -- showConnectionFailure() below now anchors to whichever of the two signals is
 // more recent, not the external one unconditionally.
 function persistLastLocalSuccess(timestamp) {
+  lastSessionSuccessAt = timestamp;
   try {
     localStorage.setItem(LS_LAST_LOCAL_SUCCESS_AT, String(timestamp));
   } catch (e) {
@@ -1071,6 +1083,63 @@ function getPersistedLastLocalSuccess() {
   } catch (e) {
     return null;
   }
+}
+
+// The independent health signal, but ONLY while the thing that produces it is still running.
+//
+// MAX-LAST-KNOWN-GOOD (2026-12-13). health-status.json's lastOnlineAt comes from the
+// battle-buddy-games/Status repo's health-check.yml run history (see loadHealthStatus()). GitHub
+// disables scheduled workflows in an inactive repository, and that is exactly what happened: the
+// last run was 2026-10-27, so lastOnlineAt was frozen 47 days in the past and every offline modal
+// reported "Last confirmed online: Oct 27" with a 67843-minute elapsed counter -- on a platform
+// that had been serving a deploy an hour earlier. A stale producer is not evidence about the
+// platform at all, so the freshness of the CHECK (lastCheckedAt) -- not the age of the success
+// timestamp -- is what decides whether this source may be used.
+function getFreshHealthStatusOnlineAt() {
+  if (!HEALTH_STATUS || !HEALTH_STATUS.lastOnlineAt || !HEALTH_STATUS.lastCheckedAt) return NaN;
+  const checkedAt = new Date(HEALTH_STATUS.lastCheckedAt).getTime();
+  if (isNaN(checkedAt) || Date.now() - checkedAt > SIGNAL_FRESHNESS_MS) return NaN;
+  const onlineAt = new Date(HEALTH_STATUS.lastOnlineAt).getTime();
+  return isNaN(onlineAt) ? NaN : onlineAt;
+}
+
+// The most recent release config.json records as DEPLOYED. A successful deployment is proof the
+// platform was serving at that moment, which makes it a hard lower bound on "last known good" --
+// exactly what is needed when no health signal is fresh (fresh page load during an outage).
+function getNewestDeployedReleaseAt() {
+  const releases = CONFIG && CONFIG.releases ? CONFIG.releases : [];
+  for (let i = releases.length - 1; i >= 0; i--) {
+    const release = releases[i];
+    if (!release || !release.timestamp || getReleaseStatus(release) !== 'deployed') continue;
+    const at = new Date(release.timestamp).getTime();
+    if (!isNaN(at)) return at;
+  }
+  return NaN;
+}
+
+// Resolve the best available "last known good" moment: the MOST RECENT of every signal that is
+// still valid. Each candidate is a lower bound, so the newest one is never less accurate than the
+// others -- and an implausibly old one simply loses instead of being displayed.
+function resolveLastKnownOnline() {
+  const candidates = [];
+  if (lastSessionSuccessAt) {
+    candidates.push({ at: lastSessionSuccessAt, source: "this tab's own last successful health check" });
+  }
+  const persisted = getPersistedLastLocalSuccess();
+  if (persisted) {
+    candidates.push({ at: persisted, source: "this browser's last successful health check" });
+  }
+  const healthStatus = getFreshHealthStatusOnlineAt();
+  if (!isNaN(healthStatus)) {
+    candidates.push({ at: healthStatus, source: 'health-status.json' });
+  }
+  const deployedAt = getNewestDeployedReleaseAt();
+  if (!isNaN(deployedAt)) {
+    candidates.push({ at: deployedAt, source: 'the most recent successful deployment' });
+  }
+  if (candidates.length === 0) return { at: NaN, source: null };
+  candidates.sort((a, b) => b.at - a.at);
+  return candidates[0];
 }
 
 // Health check for tunnel address using /api/HealthCheck/system (like gateway.js)
@@ -1117,12 +1186,16 @@ function getUpdatingStage(elapsed) {
   return stage;
 }
 
-// Format seconds as M:SS
+// Format seconds as M:SS, switching to H:MM above an hour. The minute counter used to run
+// unbounded, so a bad anchor rendered as the 67843:31 seen on 2026-12-13; that anchor is fixed
+// above, and this keeps a genuinely long outage readable rather than a wall of minutes.
 function formatCountdown(seconds) {
   if (seconds < 0) seconds = 0;
-  const m = Math.floor(seconds / 60);
   const s = seconds % 60;
-  return `${m}:${s.toString().padStart(2, '0')}`;
+  const m = Math.floor(seconds / 60) % 60;
+  const h = Math.floor(seconds / 3600);
+  if (h > 0) return `${h}h ${m.toString().padStart(2, '0')}m`;
+  return `${Math.floor(seconds / 60)}:${s.toString().padStart(2, '0')}`;
 }
 
 // Get the current stage index (0-5) based on elapsed time
@@ -1428,42 +1501,21 @@ function showConnectionFailure(title, message) {
   // before actually going down.
   detectedRelease = getLatestRelease();
 
-  // Determine timer start time -- "last confirmed online", most reliable (= most recent) signal wins:
-  // 1. The MORE RECENT of (a) HEALTH_STATUS.lastOnlineAt from the independent GitHub-Actions
-  //    health check (health-status.json), and (b) this browser's own last confirmed-successful
-  //    checkTunnelHealth() poll (LS_LAST_LOCAL_SUCCESS_AT). The external check's cron is declared
-  //    every 15 minutes but its observed real-world cadence can be 1-3+ hours (GitHub Actions does
-  //    not guarantee schedule-trigger timing for a low-traffic repo -- see the doc comment on
-  //    persistLastLocalSuccess() above), so trusting it unconditionally can report an "offline for
-  //    X minutes" figure far larger than the platform was actually unreachable. Picking whichever
-  //    signal is more recent never makes the reported duration LONGER than reality -- both are
-  //    lower bounds on "last known good", so the tighter (more recent) one is always at least as
-  //    accurate.
-  // 2. Persisted failure detection time from localStorage (survives refresh, keeps a stable
-  //    anchor across reloads even if neither signal above is available).
-  // 3. Current time (last resort, only on first detection with no signal available at all).
-  const healthStatusOnlineAt = HEALTH_STATUS && HEALTH_STATUS.lastOnlineAt
-    ? new Date(HEALTH_STATUS.lastOnlineAt).getTime()
-    : NaN;
-  const localSuccessAt = getPersistedLastLocalSuccess();
-
-  let lastOnlineAt = NaN;
-  let lastOnlineSource = null;
-  if (!isNaN(healthStatusOnlineAt) && localSuccessAt) {
-    if (localSuccessAt > healthStatusOnlineAt) {
-      lastOnlineAt = localSuccessAt;
-      lastOnlineSource = 'this browser\'s own last successful check (more recent than health-status.json)';
-    } else {
-      lastOnlineAt = healthStatusOnlineAt;
-      lastOnlineSource = 'health-status.json';
-    }
-  } else if (!isNaN(healthStatusOnlineAt)) {
-    lastOnlineAt = healthStatusOnlineAt;
-    lastOnlineSource = 'health-status.json';
-  } else if (localSuccessAt) {
-    lastOnlineAt = localSuccessAt;
-    lastOnlineSource = 'this browser\'s own last successful check';
-  }
+  // Determine timer start time -- "last confirmed online": the MOST RECENT valid signal wins.
+  // Candidates, all lower bounds on "last known good":
+  //   1. this tab's own last successful checkTunnelHealth() poll (no age ceiling -- it is the
+  //      tightest signal available while a tab has been open and polling),
+  //   2. this browser's last successful check from localStorage (2h ceiling),
+  //   3. health-status.json, but only while its producer is still running (see
+  //      getFreshHealthStatusOnlineAt -- a disabled workflow freezes it, which is what produced
+  //      a 47-day-old anchor on 2026-12-13),
+  //   4. the most recent release config.json records as deployed -- proof the platform was
+  //      serving then, which is what saves a fresh page load during an outage.
+  // Persisted failure time (2h ceiling) is the fallback when none of the above exists, and the
+  // current time the last resort.
+  const resolved = resolveLastKnownOnline();
+  const lastOnlineAt = resolved.at;
+  const lastOnlineSource = resolved.source;
 
   if (!isNaN(lastOnlineAt)) {
     updatingStartTime = lastOnlineAt;
