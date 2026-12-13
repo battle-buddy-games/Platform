@@ -184,7 +184,7 @@
                          "title":  "fix(nav): append the new areas after Servers instead of before Forum (#1048)",
                          "timestamp":  "2026-12-13T16:49:11Z",
                          "environment":  "production",
-                         "status":  "failed"
+                         "status":  "deploying"
                      }
                  ]
 }
