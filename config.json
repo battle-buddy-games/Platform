@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-649240c",
-                         "title":  "feat(discord): gate guild messages on platform linkage, with a heavy channel ...",
-                         "timestamp":  "2026-12-11T16:51:47Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-5687e31",
                          "title":  "Role-sensitive navbar, Insider area, foldout menus, and official servers (#1035)",
                          "timestamp":  "2026-12-11T18:17:01Z",
@@ -183,6 +176,13 @@
                          "version":  "build-67ee4aa",
                          "title":  "feat(nav): link partner-program chips, rework Servers and Forum dropdowns (#1...",
                          "timestamp":  "2026-12-13T20:37:57Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-c96652e",
+                         "title":  "fix(theme): stop painting the shared grey photo behind every page (#1060)",
+                         "timestamp":  "2026-12-13T23:39:21Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
