@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-88fa981",
+                         "title":  "fix(sdk): treat a zero-length source archive as a cache miss (#1030)",
+                         "timestamp":  "2026-12-11T13:37:50Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-7466110",
                          "title":  "fix(harness): rank the relaunch target instead of taking the first self-decla...",
                          "timestamp":  "2026-12-11T15:24:13Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-13T16:49:11Z",
                          "environment":  "production",
                          "status":  "failed"
-                     },
-                     {
-                         "version":  "build-d6f7749",
-                         "title":  "fix(nav): paint the foldout dropdown from theme tokens, not Bootstrap white (...",
-                         "timestamp":  "2026-12-13T17:50:14Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
