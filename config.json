@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-82d0123",
-                         "title":  "fix(chat): stop the Configure control failing silently when its island is abs...",
-                         "timestamp":  "2026-12-11T09:09:05Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-62b3a91",
                          "title":  "feat(sdk): compose source archives ahead of the jobs that download them (#1025)",
                          "timestamp":  "2026-12-11T10:32:11Z",
@@ -183,6 +176,13 @@
                          "version":  "build-a3f246d",
                          "title":  "fix(platform): gate nav items and playtest content by program membership (#1043)",
                          "timestamp":  "2026-12-12T23:24:53Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-ef3e5fc",
+                         "title":  "fix(auth): silently re-establish the session after a tunnel host change (#1045)",
+                         "timestamp":  "2026-12-12T23:58:08Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
