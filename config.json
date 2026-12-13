@@ -184,7 +184,7 @@
                          "title":  "fix(auth): silently re-establish the session after a tunnel host change (#1045)",
                          "timestamp":  "2026-12-12T23:58:08Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
