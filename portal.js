@@ -127,6 +127,160 @@ function claimSignInTokenOnce(token) {
   return token;
 }
 
+// ---------------------------------------------------------------------------
+// Silent re-mint after a tunnel host change (2026-12-12)
+// ---------------------------------------------------------------------------
+// The platform is framed through a Cloudflare QUICK tunnel, whose hostname is random
+// per restart -- so every platform update moves the origin and the browser stops
+// sending the FPS.Auth cookie that belongs to the old host. The ticket is still
+// valid (data-protection keys are shared SQLite); only the cookie is orphaned.
+//
+// The framed platform volunteers its auth state (js/portal-auth-state-signal.js emits
+// { type: 'platform-auth-state', authenticated }). When it says "signed out" and this
+// browser holds a remember token on THIS (stable, github.io) origin, the portal mints
+// a fresh cookie on the current host by POSTing the token to /auth/signin-long-token
+// in a hidden frame -- POST rather than the GET leg so the bearer token never reaches
+// cloudflared's or nginx's request-line logs (class: CredentialInLoggedUrl).
+//
+// Bounded by construction: one attempt per host per REAUTH_GUARD_TTL_MS (sessionStorage),
+// and the guard is only cleared by a proven authenticated signal. A host with no usable
+// token, an expired token, or a failed POST degrades to the ordinary sign-in path.
+const LONG_REMEMBER_TOKEN_KEY = 'bb_long_remember_token';
+const REAUTH_GUARD_PREFIX = 'bb_portal_reauth_attempted:';
+const REAUTH_GUARD_TTL_MS = 10 * 60 * 1000;
+// Set by gateway.js when the backend redirects there with signedOut=1. A deliberate sign-out must
+// never be undone by the silent path; it is cleared the moment a real authenticated session appears.
+const REAUTH_SUPPRESSED_KEY = 'bb_portal_reauth_suppressed';
+let silentReauthInFlight = false;
+
+function readSavedLongToken() {
+  try {
+    const raw = localStorage.getItem(LONG_REMEMBER_TOKEN_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed || !parsed.token) return null;
+    if (parsed.expiresAt) {
+      const expires = new Date(parsed.expiresAt).getTime();
+      if (!isNaN(expires) && expires <= Date.now()) {
+        console.log('[Portal] Saved remember token has expired; a manual sign-in is required.');
+        return null;
+      }
+    }
+    return parsed.token;
+  } catch (e) {
+    return null;
+  }
+}
+
+function postLongTokenForCookie(token) {
+  return new Promise(function (resolve) {
+    if (!tunnelBaseUrl) { resolve(false); return; }
+
+    const frameName = 'bb-reauth-' + Date.now();
+    const frame = document.createElement('iframe');
+    frame.name = frameName;
+    frame.style.display = 'none';
+    frame.setAttribute('aria-hidden', 'true');
+    frame.setAttribute('tabindex', '-1');
+    document.body.appendChild(frame);
+
+    const form = document.createElement('form');
+    form.method = 'POST';
+    form.action = tunnelBaseUrl.replace(/\/$/, '') + '/auth/signin-long-token';
+    form.target = frameName;
+    form.style.display = 'none';
+
+    function addField(name, value) {
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = name;
+      input.value = value;
+      form.appendChild(input);
+    }
+    addField('token', token);
+    // Host-local target: the hidden frame must not pull the portal back in.
+    addField('returnUrl', '/');
+    document.body.appendChild(form);
+
+    let settled = false;
+    function finish() {
+      if (settled) return;
+      settled = true;
+      try { form.remove(); } catch (e) { /* best-effort cleanup */ }
+      try { frame.remove(); } catch (e) { /* best-effort cleanup */ }
+      resolve(true);
+    }
+
+    frame.addEventListener('load', finish, { once: true });
+    // Never hang the page on a silent attempt; the reload below is still safe.
+    setTimeout(finish, 8000);
+
+    try {
+      form.submit();
+    } catch (e) {
+      console.warn('[Portal] Could not submit the silent re-authentication form:', e);
+      finish();
+    }
+  });
+}
+
+async function attemptSilentReauth() {
+  if (silentReauthInFlight) return;
+
+  try {
+    if (localStorage.getItem(REAUTH_SUPPRESSED_KEY)) {
+      return; // The person signed out on purpose; do not undo it.
+    }
+  } catch (e) {
+    // localStorage unavailable -- fall through; the in-flight flag still bounds this page.
+  }
+
+  const token = readSavedLongToken();
+  if (!token) {
+    // No remember token on this browser: nothing to re-mint with. The ordinary
+    // sign-in affordance is the only correct path.
+    return;
+  }
+
+  const guardKey = REAUTH_GUARD_PREFIX + (tunnelBaseUrl || '');
+  try {
+    const last = parseInt(sessionStorage.getItem(guardKey) || '0', 10);
+    if (last && (Date.now() - last) < REAUTH_GUARD_TTL_MS) {
+      return;
+    }
+    sessionStorage.setItem(guardKey, String(Date.now()));
+  } catch (e) {
+    // sessionStorage unavailable -- fall through; the in-flight flag still stops
+    // a single page from looping.
+  }
+
+  silentReauthInFlight = true;
+  reportPortalDiagnostic('PortalSilentReauthAttempted',
+    'Re-minting the session cookie on the current host after a tunnel change | host=' + tunnelBaseUrl);
+
+  try {
+    await postLongTokenForCookie(token);
+    // Reload the frame so it is served with the freshly minted cookie. The platform
+    // posts its state again on load; an authenticated answer clears the guard.
+    if (typeof refreshToNewAddress === 'function') {
+      refreshToNewAddress(tunnelBaseUrl);
+    }
+  } finally {
+    silentReauthInFlight = false;
+  }
+}
+
+function handlePlatformAuthState(authenticated) {
+  if (authenticated) {
+    try { sessionStorage.removeItem(REAUTH_GUARD_PREFIX + (tunnelBaseUrl || '')); } catch (e) { /* ignore */ }
+    // A proven session means any earlier deliberate sign-out is superseded.
+    try { localStorage.removeItem(REAUTH_SUPPRESSED_KEY); } catch (e) { /* ignore */ }
+    return;
+  }
+
+  attemptSilentReauth();
+}
+
 // Always-on diagnostic telemetry for the sign-in bounce loop (NOT gated behind debug mode --
 // this is the exact failure signature reported for cross-origin iframe cookie loss, and there was
 // previously no signal at all from a real user's session unless they had manually enabled debug
@@ -2417,6 +2571,13 @@ async function loadTunnel() {
     // the path to the address bar. A failure route is neither of those things.
     if (event.data && event.data.type === 'portal-failure') {
       handleFramedFailure(event.data);
+      return;
+    }
+
+    // The framed platform volunteered its auth state (js/portal-auth-state-signal.js). A signed-out
+    // answer after a tunnel host change is the orphaned-cookie case this portal can heal silently.
+    if (event.data && event.data.type === 'platform-auth-state') {
+      handlePlatformAuthState(event.data.authenticated === true);
       return;
     }
 

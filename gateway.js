@@ -3109,6 +3109,23 @@ window.addEventListener('DOMContentLoaded', async () => {
   // CRITICAL: Check for link mode FIRST, before loadConfig or any other initialization.
   // This prevents any other code path from stripping URL params or triggering auto sign-in.
   const earlyParams = new URLSearchParams(window.location.search);
+
+  // Deliberate sign-out (the backend's Login redirect carries signedOut=1). The portal silently
+  // re-mints the session cookie from the remember token when the framed platform reports "signed
+  // out", which would sign the person straight back in after they chose to leave -- so record the
+  // choice on the shared github.io origin. Cleared by the portal when a real sign-in is observed.
+  try {
+    if (earlyParams.get('signedOut') === '1') {
+      localStorage.setItem('bb_portal_reauth_suppressed', String(Date.now()));
+      earlyParams.delete('signedOut');
+      const cleanSignedOutUrl = window.location.pathname
+        + (earlyParams.toString() ? '?' + earlyParams.toString() : '');
+      window.history.replaceState({}, document.title, cleanSignedOutUrl);
+      console.log('[Gateway] Deliberate sign-out recorded - silent re-authentication suppressed.');
+    }
+  } catch (e) {
+    console.warn('[Gateway] Could not record the deliberate sign-out suppression:', e);
+  }
   const earlyLinkParam = earlyParams.get('link');
   const earlyLinkingMode = earlyParams.get('linkingModeEnabled');
   const earlyProvider = earlyParams.get('provider');
