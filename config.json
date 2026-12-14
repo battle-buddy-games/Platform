@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-893b07a",
-                         "title":  "fix(catalogue): scope type pages and offer a product chooser (#1040)",
-                         "timestamp":  "2026-12-12T14:12:48Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-e220f38",
                          "title":  "Create news Platform activity update — 2026-12-12 (15:49 UTC)",
                          "timestamp":  "2026-12-12T16:52:49Z",
@@ -184,7 +177,14 @@
                          "title":  "fix(home): drop row 1\u0027s wrapper panel, keep the featured product card (#1065)",
                          "timestamp":  "2026-12-14T02:39:44Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-af58bdd",
+                         "title":  "feat(nav): render the Forum dropdown from a cached portal tree (#1066)",
+                         "timestamp":  "2026-12-14T03:23:20Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
