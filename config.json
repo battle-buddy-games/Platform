@@ -184,7 +184,7 @@
                          "title":  "feat(patron): cover the full Patrons page contribution list with states (#1076)",
                          "timestamp":  "2026-12-14T19:53:15Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
