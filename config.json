@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-b53a239",
+                         "title":  "fix(catalogue): drop the demo variant scope and improve catalogue browsing (#...",
+                         "timestamp":  "2026-12-12T20:27:16Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-a3f246d",
                          "title":  "fix(platform): gate nav items and playtest content by program membership (#1043)",
                          "timestamp":  "2026-12-12T23:24:53Z",
@@ -176,13 +183,6 @@
                          "version":  "build-acf020d",
                          "title":  "fix(discord): decode JSON-encoded transcript content before posting to Discor...",
                          "timestamp":  "2026-12-14T16:00:25Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-c5359da",
-                         "title":  "Release build-acf020d: fix(discord): decode JSON-encoded transcript content b...",
-                         "timestamp":  "2026-12-14T16:57:16Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
