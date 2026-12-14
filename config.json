@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-89b8a56",
-                         "title":  "perf(chat): parallel asset loading, deploy-stamped caching, origin compressio...",
-                         "timestamp":  "2026-12-11T20:01:53Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-e61ef6a",
                          "title":  "Create news Platform activity update — 2026-12-12 (10:49 UTC)",
                          "timestamp":  "2026-12-12T11:21:51Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-14T01:26:54Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-781d63c",
+                         "title":  "Catalogue: make git the version axis and browse history (#1062)",
+                         "timestamp":  "2026-12-14T01:58:48Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
