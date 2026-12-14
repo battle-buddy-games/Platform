@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-faffc94",
-                         "title":  "fix(sitemap): restore the nav-to-registry drift guard and declare the new are...",
-                         "timestamp":  "2026-12-13T00:59:29Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-71786be",
                          "title":  "Release build-faffc94: fix(sitemap): restore the nav-to-registry drift guard ...",
                          "timestamp":  "2026-12-13T01:34:32Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-14T19:03:25Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-c4c3bbf",
+                         "title":  "feat(patron): cover the full Patrons page contribution list with states (#1076)",
+                         "timestamp":  "2026-12-14T19:53:15Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
