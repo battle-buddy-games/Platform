@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e5c54c0",
-                         "title":  "Add Live, Create, OpenDev, Playtest and Tester Program areas (#1041)",
-                         "timestamp":  "2026-12-12T18:02:53Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-d0c9cf7",
                          "title":  "ci(host): configure auto-logon from the repo that holds the credential (#1042)",
                          "timestamp":  "2026-12-12T18:22:42Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-14T12:40:30Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-09baaa3",
+                         "title":  "Create news Platform activity update — 2026-12-14 (13:59 UTC)",
+                         "timestamp":  "2026-12-14T14:03:44Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
