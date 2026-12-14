@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-d0c9cf7",
-                         "title":  "ci(host): configure auto-logon from the repo that holds the credential (#1042)",
-                         "timestamp":  "2026-12-12T18:22:42Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-22c88a2",
                          "title":  "Release build-d0c9cf7: ci(host): configure auto-logon from the repo that hold...",
                          "timestamp":  "2026-12-12T19:50:48Z",
@@ -183,6 +176,13 @@
                          "version":  "build-09baaa3",
                          "title":  "Create news Platform activity update — 2026-12-14 (13:59 UTC)",
                          "timestamp":  "2026-12-14T14:03:44Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-d39065d",
+                         "title":  "Release build-09baaa3: Create news Platform activity update — 2026-12-14 (13:...",
+                         "timestamp":  "2026-12-14T14:40:47Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
