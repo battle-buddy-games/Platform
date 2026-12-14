@@ -47,6 +47,20 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-a3f246d",
+                         "title":  "fix(platform): gate nav items and playtest content by program membership (#1043)",
+                         "timestamp":  "2026-12-12T23:24:53Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-ef3e5fc",
+                         "title":  "fix(auth): silently re-establish the session after a tunnel host change (#1045)",
+                         "timestamp":  "2026-12-12T23:58:08Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-faffc94",
                          "title":  "fix(sitemap): restore the nav-to-registry drift guard and declare the new are...",
                          "timestamp":  "2026-12-13T00:59:29Z",
@@ -171,20 +185,6 @@
                          "timestamp":  "2026-12-14T16:57:16Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-6554150",
-                         "title":  "fix(discord): resolve emoji-prefixed channel links and defer DM buttons (#1074)",
-                         "timestamp":  "2026-12-14T18:33:54Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-6416043",
-                         "title":  "fix(projects-releases): authenticate GitHubToken scheme on CI service endpoin...",
-                         "timestamp":  "2026-12-14T19:03:25Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
