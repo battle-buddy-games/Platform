@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-06f08d0",
-                         "title":  "Create news Platform activity update — 2026-12-12 (16:50 UTC)",
-                         "timestamp":  "2026-12-12T17:14:12Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-e5c54c0",
                          "title":  "Add Live, Create, OpenDev, Playtest and Tester Program areas (#1041)",
                          "timestamp":  "2026-12-12T18:02:53Z",
@@ -184,7 +177,14 @@
                          "title":  "Create news Platform activity update — 2026-12-14 (11:58 UTC)",
                          "timestamp":  "2026-12-14T12:16:32Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-e2ef996",
+                         "title":  "Release build-db38e5e: Create news Platform activity update — 2026-12-14 (11:...",
+                         "timestamp":  "2026-12-14T12:40:30Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
