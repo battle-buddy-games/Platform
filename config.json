@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-22c88a2",
-                         "title":  "Release build-d0c9cf7: ci(host): configure auto-logon from the repo that hold...",
-                         "timestamp":  "2026-12-12T19:50:48Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-b53a239",
                          "title":  "fix(catalogue): drop the demo variant scope and improve catalogue browsing (#...",
                          "timestamp":  "2026-12-12T20:27:16Z",
@@ -184,7 +177,14 @@
                          "title":  "Release build-09baaa3: Create news Platform activity update — 2026-12-14 (13:...",
                          "timestamp":  "2026-12-14T14:40:47Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-acf020d",
+                         "title":  "fix(discord): decode JSON-encoded transcript content before posting to Discor...",
+                         "timestamp":  "2026-12-14T16:00:25Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
