@@ -184,7 +184,7 @@
                          "title":  "feat(workspace-ui): add toggleable workspace Git toolbar (#1077)",
                          "timestamp":  "2026-12-14T20:42:54Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
