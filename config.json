@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-5687e31",
-                         "title":  "Role-sensitive navbar, Insider area, foldout menus, and official servers (#1035)",
-                         "timestamp":  "2026-12-11T18:17:01Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-4a90ba6",
                          "title":  "feat(buddy-desktop): fetch, align, advance, worktree lifecycle and land in th...",
                          "timestamp":  "2026-12-11T19:37:14Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-13T23:39:21Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-678a160",
+                         "title":  "fix(theme): put the decorative theme layers behind the page, and quiet row 1\u0027...",
+                         "timestamp":  "2026-12-14T01:09:47Z",
+                         "environment":  "production",
+                         "status":  "failed"
                      }
                  ]
 }
