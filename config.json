@@ -47,6 +47,20 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-5687e31",
+                         "title":  "Role-sensitive navbar, Insider area, foldout menus, and official servers (#1035)",
+                         "timestamp":  "2026-12-11T18:17:01Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-4a90ba6",
+                         "title":  "feat(buddy-desktop): fetch, align, advance, worktree lifecycle and land in th...",
+                         "timestamp":  "2026-12-11T19:37:14Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-89b8a56",
                          "title":  "perf(chat): parallel asset loading, deploy-stamped caching, origin compressio...",
                          "timestamp":  "2026-12-11T20:01:53Z",
@@ -171,20 +185,6 @@
                          "timestamp":  "2026-12-13T23:39:21Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-678a160",
-                         "title":  "fix(theme): put the decorative theme layers behind the page, and quiet row 1\u0027...",
-                         "timestamp":  "2026-12-14T01:09:47Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
-                         "version":  "build-109e3cf",
-                         "title":  "chore(home): drop the dead .dashboard-button-quiet variant (#1064)",
-                         "timestamp":  "2026-12-14T01:26:54Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
