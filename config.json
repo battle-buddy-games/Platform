@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e220f38",
-                         "title":  "Create news Platform activity update — 2026-12-12 (15:49 UTC)",
-                         "timestamp":  "2026-12-12T16:52:49Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-06f08d0",
                          "title":  "Create news Platform activity update — 2026-12-12 (16:50 UTC)",
                          "timestamp":  "2026-12-12T17:14:12Z",
@@ -183,6 +176,13 @@
                          "version":  "build-af58bdd",
                          "title":  "feat(nav): render the Forum dropdown from a cached portal tree (#1066)",
                          "timestamp":  "2026-12-14T03:23:20Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-db38e5e",
+                         "title":  "Create news Platform activity update — 2026-12-14 (11:58 UTC)",
+                         "timestamp":  "2026-12-14T12:16:32Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
