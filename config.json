@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-81de91a",
+                         "title":  "fix(nav): append the new areas after Servers instead of before Forum (#1048)",
+                         "timestamp":  "2026-12-13T16:49:11Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-d6f7749",
                          "title":  "fix(nav): paint the foldout dropdown from theme tokens, not Bootstrap white (...",
                          "timestamp":  "2026-12-13T17:50:14Z",
@@ -176,13 +183,6 @@
                          "version":  "build-0c6e568",
                          "title":  "feat(workspace-ui): add toggleable workspace Git toolbar (#1077)",
                          "timestamp":  "2026-12-14T20:42:54Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-6cd3f11",
-                         "title":  "feat(patron): theme the Patron Program pages with platform theme tokens (#1079)",
-                         "timestamp":  "2026-12-14T21:19:14Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
