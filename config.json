@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-f2825a0",
+                         "title":  "fix(home): drop row 1\u0027s wrapper panel, keep the featured product card (#1065)",
+                         "timestamp":  "2026-12-14T02:39:44Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-af58bdd",
                          "title":  "feat(nav): render the Forum dropdown from a cached portal tree (#1066)",
                          "timestamp":  "2026-12-14T03:23:20Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-15T17:54:37Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-ff3fae8",
-                         "title":  "fix(home): give the featured product text card slight transparency (#1084)",
-                         "timestamp":  "2026-12-15T19:06:02Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
