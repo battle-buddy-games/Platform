@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-67ee4aa",
-                         "title":  "feat(nav): link partner-program chips, rework Servers and Forum dropdowns (#1...",
-                         "timestamp":  "2026-12-13T20:37:57Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-c96652e",
                          "title":  "fix(theme): stop painting the shared grey photo behind every page (#1060)",
                          "timestamp":  "2026-12-13T23:39:21Z",
@@ -183,6 +176,13 @@
                          "version":  "build-1c44bbc",
                          "title":  "feat(discord): link CI failure DMs to the exact message for the run (#1080)",
                          "timestamp":  "2026-12-15T02:11:20Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-dfe7f01",
+                         "title":  "Release build-1c44bbc: feat(discord): link CI failure DMs to the exact messag...",
+                         "timestamp":  "2026-12-15T02:41:46Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
