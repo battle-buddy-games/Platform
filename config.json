@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-781d63c",
+                         "title":  "Catalogue: make git the version axis and browse history (#1062)",
+                         "timestamp":  "2026-12-14T01:58:48Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-f2825a0",
                          "title":  "fix(home): drop row 1\u0027s wrapper panel, keep the featured product card (#1065)",
                          "timestamp":  "2026-12-14T02:39:44Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-15T16:05:49Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-c375a3a",
-                         "title":  "feat(home): update Endless Crusade featured artwork (#1083)",
-                         "timestamp":  "2026-12-15T17:54:37Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
