@@ -184,7 +184,7 @@
                          "title":  "Release build-15e68f1: Release build-178f82e: Create news Platform activity u...",
                          "timestamp":  "2026-12-15T23:26:22Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
