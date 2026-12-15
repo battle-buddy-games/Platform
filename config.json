@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-c96652e",
-                         "title":  "fix(theme): stop painting the shared grey photo behind every page (#1060)",
-                         "timestamp":  "2026-12-13T23:39:21Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-678a160",
                          "title":  "fix(theme): put the decorative theme layers behind the page, and quiet row 1\u0027...",
                          "timestamp":  "2026-12-14T01:09:47Z",
@@ -183,6 +176,13 @@
                          "version":  "build-dfe7f01",
                          "title":  "Release build-1c44bbc: feat(discord): link CI failure DMs to the exact messag...",
                          "timestamp":  "2026-12-15T02:41:46Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-972f564",
+                         "title":  "Release build-dfe7f01: Release build-1c44bbc: feat(discord): link CI failure ...",
+                         "timestamp":  "2026-12-15T04:02:46Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
