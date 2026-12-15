@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-904f686",
+                         "title":  "feat(catalogue): scale the read path and sharpen the browse surfaces (#1051)",
+                         "timestamp":  "2026-12-13T19:36:40Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-67ee4aa",
                          "title":  "feat(nav): link partner-program chips, rework Servers and Forum dropdowns (#1...",
                          "timestamp":  "2026-12-13T20:37:57Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-15T00:05:32Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-1c44bbc",
-                         "title":  "feat(discord): link CI failure DMs to the exact message for the run (#1080)",
-                         "timestamp":  "2026-12-15T02:11:20Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
