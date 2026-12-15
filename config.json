@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-109e3cf",
-                         "title":  "chore(home): drop the dead .dashboard-button-quiet variant (#1064)",
-                         "timestamp":  "2026-12-14T01:26:54Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-781d63c",
                          "title":  "Catalogue: make git the version axis and browse history (#1062)",
                          "timestamp":  "2026-12-14T01:58:48Z",
@@ -184,7 +177,14 @@
                          "title":  "Create news Platform activity update — 2026-12-15 (15:10 UTC)",
                          "timestamp":  "2026-12-15T15:22:41Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-453c914",
+                         "title":  "feat(discord): enrich docs feed with embeds, change context, cross-links and ...",
+                         "timestamp":  "2026-12-15T16:05:49Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
