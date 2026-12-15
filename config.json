@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-678a160",
-                         "title":  "fix(theme): put the decorative theme layers behind the page, and quiet row 1\u0027...",
-                         "timestamp":  "2026-12-14T01:09:47Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-109e3cf",
                          "title":  "chore(home): drop the dead .dashboard-button-quiet variant (#1064)",
                          "timestamp":  "2026-12-14T01:26:54Z",
@@ -183,6 +176,13 @@
                          "version":  "build-972f564",
                          "title":  "Release build-dfe7f01: Release build-1c44bbc: feat(discord): link CI failure ...",
                          "timestamp":  "2026-12-15T04:02:46Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-56e8fac",
+                         "title":  "Create news Platform activity update — 2026-12-15 (15:10 UTC)",
+                         "timestamp":  "2026-12-15T15:22:41Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
