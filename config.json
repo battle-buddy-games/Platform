@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-af58bdd",
-                         "title":  "feat(nav): render the Forum dropdown from a cached portal tree (#1066)",
-                         "timestamp":  "2026-12-14T03:23:20Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-db38e5e",
                          "title":  "Create news Platform activity update — 2026-12-14 (11:58 UTC)",
                          "timestamp":  "2026-12-14T12:16:32Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-15T19:06:02Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-b7df750",
+                         "title":  "Release build-ff3fae8: fix(home): give the featured product text card slight ...",
+                         "timestamp":  "2026-12-15T20:06:03Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
