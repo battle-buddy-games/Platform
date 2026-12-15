@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e2ef996",
-                         "title":  "Release build-db38e5e: Create news Platform activity update — 2026-12-14 (11:...",
-                         "timestamp":  "2026-12-14T12:40:30Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-09baaa3",
                          "title":  "Create news Platform activity update — 2026-12-14 (13:59 UTC)",
                          "timestamp":  "2026-12-14T14:03:44Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-15T21:25:30Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-15e68f1",
+                         "title":  "Release build-178f82e: Create news Platform activity update — 2026-12-15 (21:...",
+                         "timestamp":  "2026-12-15T22:02:40Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
