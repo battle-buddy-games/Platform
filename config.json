@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-d6f7749",
-                         "title":  "fix(nav): paint the foldout dropdown from theme tokens, not Bootstrap white (...",
-                         "timestamp":  "2026-12-13T17:50:14Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-904f686",
                          "title":  "feat(catalogue): scale the read path and sharpen the browse surfaces (#1051)",
                          "timestamp":  "2026-12-13T19:36:40Z",
@@ -183,6 +176,13 @@
                          "version":  "build-6cd3f11",
                          "title":  "feat(patron): theme the Patron Program pages with platform theme tokens (#1079)",
                          "timestamp":  "2026-12-14T21:19:14Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-4ac1518",
+                         "title":  "Create news Platform activity update — 2026-12-14 (23:07 UTC)",
+                         "timestamp":  "2026-12-15T00:05:32Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
