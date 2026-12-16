@@ -184,7 +184,7 @@
                          "title":  "Release build-1d059d1: feat(discord): add program and SDK access channels and...",
                          "timestamp":  "2026-12-16T22:17:44Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
