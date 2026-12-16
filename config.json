@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6554150",
-                         "title":  "fix(discord): resolve emoji-prefixed channel links and defer DM buttons (#1074)",
-                         "timestamp":  "2026-12-14T18:33:54Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-6416043",
                          "title":  "fix(projects-releases): authenticate GitHubToken scheme on CI service endpoin...",
                          "timestamp":  "2026-12-14T19:03:25Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-16T12:35:18Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-40d1dc8",
+                         "title":  "Create news Platform activity update — 2026-12-16 (15:13 UTC)",
+                         "timestamp":  "2026-12-16T15:31:08Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
