@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-0c6e568",
+                         "title":  "feat(workspace-ui): add toggleable workspace Git toolbar (#1077)",
+                         "timestamp":  "2026-12-14T20:42:54Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-6cd3f11",
                          "title":  "feat(patron): theme the Patron Program pages with platform theme tokens (#1079)",
                          "timestamp":  "2026-12-14T21:19:14Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-16T16:38:36Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-68dc96c",
-                         "title":  "fix(nav): list every About page section in the About dropdown (#1086)",
-                         "timestamp":  "2026-12-16T18:20:13Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
