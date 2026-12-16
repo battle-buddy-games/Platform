@@ -184,7 +184,7 @@
                          "title":  "Create news Platform activity update — 2026-12-16 (15:13 UTC)",
                          "timestamp":  "2026-12-16T15:31:08Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
