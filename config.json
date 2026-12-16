@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6416043",
-                         "title":  "fix(projects-releases): authenticate GitHubToken scheme on CI service endpoin...",
-                         "timestamp":  "2026-12-14T19:03:25Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-c4c3bbf",
                          "title":  "feat(patron): cover the full Patrons page contribution list with states (#1076)",
                          "timestamp":  "2026-12-14T19:53:15Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-16T15:31:08Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-4501ace",
+                         "title":  "Release build-40d1dc8: Create news Platform activity update — 2026-12-16 (15:...",
+                         "timestamp":  "2026-12-16T15:58:29Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
