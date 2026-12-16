@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6cd3f11",
-                         "title":  "feat(patron): theme the Patron Program pages with platform theme tokens (#1079)",
-                         "timestamp":  "2026-12-14T21:19:14Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-4ac1518",
                          "title":  "Create news Platform activity update — 2026-12-14 (23:07 UTC)",
                          "timestamp":  "2026-12-15T00:05:32Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-16T18:20:13Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-9949ea9",
+                         "title":  "Create news Platform activity update — 2026-12-16 (20:23 UTC)",
+                         "timestamp":  "2026-12-16T20:53:26Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
