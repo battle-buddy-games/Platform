@@ -20,7 +20,7 @@
     "cloudflareTunnels":  [
                               {
                                   "name":  "cloud",
-                                  "address":  "https://medical-edges-excess-contacting.trycloudflare.com"
+                                  "address":  "https://dana-derek-mambo-defense.trycloudflare.com"
                               },
                               {
                                   "name":  "local-cloud",
@@ -46,20 +46,6 @@
                               }
                           ],
     "releases":  [
-                     {
-                         "version":  "build-d39065d",
-                         "title":  "Release build-09baaa3: Create news Platform activity update — 2026-12-14 (13:...",
-                         "timestamp":  "2026-12-14T14:40:47Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-acf020d",
-                         "title":  "fix(discord): decode JSON-encoded transcript content before posting to Discor...",
-                         "timestamp":  "2026-12-14T16:00:25Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
                      {
                          "version":  "build-c5359da",
                          "title":  "Release build-acf020d: fix(discord): decode JSON-encoded transcript content b...",
@@ -185,6 +171,20 @@
                          "timestamp":  "2026-12-15T23:26:22Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-766b051",
+                         "title":  "fix(git-mirror): self-heal stale locks on shared workspace checkout (#1085)",
+                         "timestamp":  "2026-12-15T23:50:31Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-d1dfa1f",
+                         "title":  "Release build-810bafa: Release build-15e68f1: Release build-178f82e: Create n...",
+                         "timestamp":  "2026-12-16T00:50:00Z",
+                         "environment":  "production",
+                         "status":  "failed"
                      }
                  ]
 }
