@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-c4c3bbf",
+                         "title":  "feat(patron): cover the full Patrons page contribution list with states (#1076)",
+                         "timestamp":  "2026-12-14T19:53:15Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-0c6e568",
                          "title":  "feat(workspace-ui): add toggleable workspace Git toolbar (#1077)",
                          "timestamp":  "2026-12-14T20:42:54Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-16T15:58:29Z",
                          "environment":  "production",
                          "status":  "failed"
-                     },
-                     {
-                         "version":  "build-94496f8",
-                         "title":  "Create news Platform activity update — 2026-12-16 (16:21 UTC)",
-                         "timestamp":  "2026-12-16T16:38:36Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
