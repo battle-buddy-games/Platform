@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-acf020d",
-                         "title":  "fix(discord): decode JSON-encoded transcript content before posting to Discor...",
-                         "timestamp":  "2026-12-14T16:00:25Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-c5359da",
                          "title":  "Release build-acf020d: fix(discord): decode JSON-encoded transcript content b...",
                          "timestamp":  "2026-12-14T16:57:16Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-15T23:50:31Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-d1dfa1f",
+                         "title":  "Release build-810bafa: Release build-15e68f1: Release build-178f82e: Create n...",
+                         "timestamp":  "2026-12-16T00:50:00Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
