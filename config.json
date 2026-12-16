@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-4ac1518",
+                         "title":  "Create news Platform activity update — 2026-12-14 (23:07 UTC)",
+                         "timestamp":  "2026-12-15T00:05:32Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-1c44bbc",
                          "title":  "feat(discord): link CI failure DMs to the exact message for the run (#1080)",
                          "timestamp":  "2026-12-15T02:11:20Z",
@@ -176,13 +183,6 @@
                          "version":  "build-9949ea9",
                          "title":  "Create news Platform activity update — 2026-12-16 (20:23 UTC)",
                          "timestamp":  "2026-12-16T20:53:26Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-1d059d1",
-                         "title":  "feat(discord): add program and SDK access channels and groups (#1088)",
-                         "timestamp":  "2026-12-16T21:32:55Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
