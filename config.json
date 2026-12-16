@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-dfe7f01",
-                         "title":  "Release build-1c44bbc: feat(discord): link CI failure DMs to the exact messag...",
-                         "timestamp":  "2026-12-15T02:41:46Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-972f564",
                          "title":  "Release build-dfe7f01: Release build-1c44bbc: feat(discord): link CI failure ...",
                          "timestamp":  "2026-12-15T04:02:46Z",
@@ -184,7 +177,14 @@
                          "title":  "Release build-1d059d1: feat(discord): add program and SDK access channels and...",
                          "timestamp":  "2026-12-16T22:17:44Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-cd86a9b",
+                         "title":  "feat(discord): retire the legacy insider-guest role (#1089)",
+                         "timestamp":  "2026-12-16T23:16:11Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
