@@ -184,7 +184,7 @@
                          "title":  "fix(nav): list every About page section in the About dropdown (#1086)",
                          "timestamp":  "2026-12-16T18:20:13Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
