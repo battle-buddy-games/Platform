@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-453c914",
+                         "title":  "feat(discord): enrich docs feed with embeds, change context, cross-links and ...",
+                         "timestamp":  "2026-12-15T16:05:49Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-c375a3a",
                          "title":  "feat(home): update Endless Crusade featured artwork (#1083)",
                          "timestamp":  "2026-12-15T17:54:37Z",
@@ -176,13 +183,6 @@
                          "version":  "build-bdd71be",
                          "title":  "Release build-33566d4: Create news Platform activity update — 2026-12-16 (00:...",
                          "timestamp":  "2026-12-17T01:27:44Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-ecf5fc7",
-                         "title":  "Release build-bdd71be: Release build-33566d4: Create news Platform activity u...",
-                         "timestamp":  "2026-12-17T02:11:46Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
