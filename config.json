@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-972f564",
-                         "title":  "Release build-dfe7f01: Release build-1c44bbc: feat(discord): link CI failure ...",
-                         "timestamp":  "2026-12-15T04:02:46Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-56e8fac",
                          "title":  "Create news Platform activity update — 2026-12-15 (15:10 UTC)",
                          "timestamp":  "2026-12-15T15:22:41Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-16T23:16:11Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-33566d4",
+                         "title":  "Create news Platform activity update — 2026-12-16 (00:25 UTC)",
+                         "timestamp":  "2026-12-17T00:53:20Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
