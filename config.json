@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-c375a3a",
-                         "title":  "feat(home): update Endless Crusade featured artwork (#1083)",
-                         "timestamp":  "2026-12-15T17:54:37Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-ff3fae8",
                          "title":  "fix(home): give the featured product text card slight transparency (#1084)",
                          "timestamp":  "2026-12-15T19:06:02Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-17T02:11:46Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-4061b7a",
+                         "title":  "Release build-bdd71be: Release build-33566d4: Create news Platform activity u...",
+                         "timestamp":  "2026-12-17T03:15:02Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
