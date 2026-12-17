@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-56e8fac",
-                         "title":  "Create news Platform activity update — 2026-12-15 (15:10 UTC)",
-                         "timestamp":  "2026-12-15T15:22:41Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-453c914",
                          "title":  "feat(discord): enrich docs feed with embeds, change context, cross-links and ...",
                          "timestamp":  "2026-12-15T16:05:49Z",
@@ -184,7 +177,14 @@
                          "title":  "Create news Platform activity update — 2026-12-16 (00:25 UTC)",
                          "timestamp":  "2026-12-17T00:53:20Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-bdd71be",
+                         "title":  "Release build-33566d4: Create news Platform activity update — 2026-12-16 (00:...",
+                         "timestamp":  "2026-12-17T01:27:44Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
