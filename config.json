@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-766b051",
-                         "title":  "fix(git-mirror): self-heal stale locks on shared workspace checkout (#1085)",
-                         "timestamp":  "2026-12-15T23:50:31Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-d1dfa1f",
                          "title":  "Release build-810bafa: Release build-15e68f1: Release build-178f82e: Create n...",
                          "timestamp":  "2026-12-16T00:50:00Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-17T20:07:44Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-93f833d",
+                         "title":  "Create news Platform activity update — 2026-12-17 (20:28 UTC)",
+                         "timestamp":  "2026-12-17T21:31:18Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
