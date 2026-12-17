@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-b7df750",
-                         "title":  "Release build-ff3fae8: fix(home): give the featured product text card slight ...",
-                         "timestamp":  "2026-12-15T20:06:03Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-178f82e",
                          "title":  "Create news Platform activity update — 2026-12-15 (21:11 UTC)",
                          "timestamp":  "2026-12-15T21:25:30Z",
@@ -183,6 +176,13 @@
                          "version":  "build-ad66a10",
                          "title":  "Create news Platform activity update — 2026-12-17 (03:25 UTC)",
                          "timestamp":  "2026-12-17T04:15:21Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-032efe6",
+                         "title":  "Create news Platform activity update — 2026-12-17 (12:26 UTC)",
+                         "timestamp":  "2026-12-17T13:22:41Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
