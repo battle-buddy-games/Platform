@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-27483be",
-                         "title":  "Create news Platform activity update — 2026-12-16 (12:12 UTC)",
-                         "timestamp":  "2026-12-16T12:35:18Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-40d1dc8",
                          "title":  "Create news Platform activity update — 2026-12-16 (15:13 UTC)",
                          "timestamp":  "2026-12-16T15:31:08Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-17T22:21:19Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-2b2ee50",
+                         "title":  "feat(desktop): inspect and pause background GitHub runners from the tray (#1096)",
+                         "timestamp":  "2026-12-17T23:44:07Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
