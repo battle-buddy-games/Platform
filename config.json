@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-ff3fae8",
-                         "title":  "fix(home): give the featured product text card slight transparency (#1084)",
-                         "timestamp":  "2026-12-15T19:06:02Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-b7df750",
                          "title":  "Release build-ff3fae8: fix(home): give the featured product text card slight ...",
                          "timestamp":  "2026-12-15T20:06:03Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-17T03:15:02Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-ad66a10",
+                         "title":  "Create news Platform activity update — 2026-12-17 (03:25 UTC)",
+                         "timestamp":  "2026-12-17T04:15:21Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
