@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-810bafa",
+                         "title":  "Release build-15e68f1: Release build-178f82e: Create news Platform activity u...",
+                         "timestamp":  "2026-12-15T23:26:22Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-766b051",
                          "title":  "fix(git-mirror): self-heal stale locks on shared workspace checkout (#1085)",
                          "timestamp":  "2026-12-15T23:50:31Z",
@@ -176,13 +183,6 @@
                          "version":  "build-1c0fe14",
                          "title":  "feat(desktop): manage CI build subscriptions per game and channel (#1090)",
                          "timestamp":  "2026-12-17T18:52:23Z",
-                         "environment":  "production",
-                         "status":  "deploying"
-                     },
-                     {
-                         "version":  "build-3661bfa",
-                         "title":  "fix(ci): retry transient gateway errors during Buddy uploads (#1093)",
-                         "timestamp":  "2026-12-17T20:07:44Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
