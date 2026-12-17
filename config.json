@@ -184,7 +184,7 @@
                          "title":  "feat(platform): expose self-scoped player role status API (#1095)",
                          "timestamp":  "2026-12-17T22:21:19Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
