@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-db34c98",
-                         "title":  "Create news Platform activity update — 2026-12-17 (17:27 UTC)",
-                         "timestamp":  "2026-12-17T18:14:25Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-1c0fe14",
                          "title":  "feat(desktop): manage CI build subscriptions per game and channel (#1090)",
                          "timestamp":  "2026-12-17T18:52:23Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-18T19:24:16Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-77e3947",
+                         "title":  "feat(discord): unify media production feeds into one hub (#1108)",
+                         "timestamp":  "2026-12-18T20:11:37Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
