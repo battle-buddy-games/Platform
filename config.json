@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-68dc96c",
-                         "title":  "fix(nav): list every About page section in the About dropdown (#1086)",
-                         "timestamp":  "2026-12-16T18:20:13Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-9949ea9",
                          "title":  "Create news Platform activity update — 2026-12-16 (20:23 UTC)",
                          "timestamp":  "2026-12-16T20:53:26Z",
@@ -183,6 +176,13 @@
                          "version":  "build-19e11b8",
                          "title":  "feat(platform): integrate Citizen Core and its game families across the catal...",
                          "timestamp":  "2026-12-18T01:15:19Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-4070e50",
+                         "title":  "Separate Partial-API-Safe and Final assembly grants and validate v3 archives ...",
+                         "timestamp":  "2026-12-18T03:20:10Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
