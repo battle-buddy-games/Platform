@@ -184,7 +184,7 @@
                          "title":  "Release build-05c1b80: feat(discord): unify pipelines boards into sibling thr...",
                          "timestamp":  "2026-12-18T15:47:48Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
