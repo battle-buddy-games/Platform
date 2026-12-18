@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-032efe6",
-                         "title":  "Create news Platform activity update — 2026-12-17 (12:26 UTC)",
-                         "timestamp":  "2026-12-17T13:22:41Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-db34c98",
                          "title":  "Create news Platform activity update — 2026-12-17 (17:27 UTC)",
                          "timestamp":  "2026-12-17T18:14:25Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-18T18:00:08Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-52a6bf0",
+                         "title":  "Release build-fc37199: Release build-c23ea3a: Release build-3189b49: Release ...",
+                         "timestamp":  "2026-12-18T19:24:16Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
