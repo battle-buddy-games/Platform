@@ -184,7 +184,7 @@
                          "title":  "feat(discord): unify pipelines boards into sibling threads (#1107)",
                          "timestamp":  "2026-12-18T14:41:56Z",
                          "environment":  "production",
-                         "status":  "failed"
+                         "status":  "deploying"
                      }
                  ]
 }
