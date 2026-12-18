@@ -184,7 +184,7 @@
                          "title":  "Release build-8bb23b2: fix(home): move get-set-up tile into a third Welcome r...",
                          "timestamp":  "2026-12-18T07:22:04Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
