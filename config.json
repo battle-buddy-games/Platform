@@ -20,7 +20,7 @@
     "cloudflareTunnels":  [
                               {
                                   "name":  "cloud",
-                                  "address":  "https://cure-vids-bingo-biographies.trycloudflare.com"
+                                  "address":  "https://grande-batman-examine-usr.trycloudflare.com"
                               },
                               {
                                   "name":  "local-cloud",
@@ -46,20 +46,6 @@
                               }
                           ],
     "releases":  [
-                     {
-                         "version":  "build-27483be",
-                         "title":  "Create news Platform activity update — 2026-12-16 (12:12 UTC)",
-                         "timestamp":  "2026-12-16T12:35:18Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-40d1dc8",
-                         "title":  "Create news Platform activity update — 2026-12-16 (15:13 UTC)",
-                         "timestamp":  "2026-12-16T15:31:08Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
                      {
                          "version":  "build-4501ace",
                          "title":  "Release build-40d1dc8: Create news Platform activity update — 2026-12-16 (15:...",
@@ -183,6 +169,20 @@
                          "version":  "build-fde5cd3",
                          "title":  "feat(platform): expose self-scoped player role status API (#1095)",
                          "timestamp":  "2026-12-17T22:21:19Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-2b2ee50",
+                         "title":  "feat(desktop): inspect and pause background GitHub runners from the tray (#1096)",
+                         "timestamp":  "2026-12-17T23:44:07Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-3ff3255",
+                         "title":  "Create news Platform activity update — 2026-12-17 (23:28 UTC)",
+                         "timestamp":  "2026-12-18T00:07:47Z",
                          "environment":  "production",
                          "status":  "failed"
                      }
