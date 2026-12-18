@@ -184,7 +184,7 @@
                          "title":  "Separate Partial-API-Safe and Final assembly grants and validate v3 archives ...",
                          "timestamp":  "2026-12-18T03:20:10Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
