@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-ad66a10",
-                         "title":  "Create news Platform activity update — 2026-12-17 (03:25 UTC)",
-                         "timestamp":  "2026-12-17T04:15:21Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-032efe6",
                          "title":  "Create news Platform activity update — 2026-12-17 (12:26 UTC)",
                          "timestamp":  "2026-12-17T13:22:41Z",
@@ -184,7 +177,14 @@
                          "title":  "Release build-3189b49: Release build-05c1b80: feat(discord): unify pipelines ...",
                          "timestamp":  "2026-12-18T16:59:17Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-fc37199",
+                         "title":  "Release build-c23ea3a: Release build-3189b49: Release build-05c1b80: feat(dis...",
+                         "timestamp":  "2026-12-18T18:00:08Z",
+                         "environment":  "production",
+                         "status":  "failed"
                      }
                  ]
 }
