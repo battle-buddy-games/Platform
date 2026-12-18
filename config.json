@@ -47,20 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-9949ea9",
-                         "title":  "Create news Platform activity update — 2026-12-16 (20:23 UTC)",
-                         "timestamp":  "2026-12-16T20:53:26Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-1d059d1",
-                         "title":  "feat(discord): add program and SDK access channels and groups (#1088)",
-                         "timestamp":  "2026-12-16T21:32:55Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-df93844",
                          "title":  "Release build-1d059d1: feat(discord): add program and SDK access channels and...",
                          "timestamp":  "2026-12-16T22:17:44Z",
@@ -183,6 +169,20 @@
                          "version":  "build-4070e50",
                          "title":  "Separate Partial-API-Safe and Final assembly grants and validate v3 archives ...",
                          "timestamp":  "2026-12-18T03:20:10Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-828fc79",
+                         "title":  "Expose current Windows playtest build and prevent late CI rollbacks (#1103)",
+                         "timestamp":  "2026-12-18T05:27:50Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-8bb23b2",
+                         "title":  "fix(home): move get-set-up tile into a third Welcome row and retitle row 2 he...",
+                         "timestamp":  "2026-12-18T05:56:28Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
