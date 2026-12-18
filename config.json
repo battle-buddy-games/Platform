@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-bdd71be",
+                         "title":  "Release build-33566d4: Create news Platform activity update — 2026-12-16 (00:...",
+                         "timestamp":  "2026-12-17T01:27:44Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-ecf5fc7",
                          "title":  "Release build-bdd71be: Release build-33566d4: Create news Platform activity u...",
                          "timestamp":  "2026-12-17T02:11:46Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-18T12:52:04Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-05c1b80",
-                         "title":  "feat(discord): unify pipelines boards into sibling threads (#1107)",
-                         "timestamp":  "2026-12-18T14:41:56Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
