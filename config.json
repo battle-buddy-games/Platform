@@ -184,7 +184,7 @@
                          "title":  "feat(discord): consolidate asset category listings into assets hub threads (#...",
                          "timestamp":  "2026-12-18T23:08:37Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
