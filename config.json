@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-05c1b80",
-                         "title":  "feat(discord): unify pipelines boards into sibling threads (#1107)",
-                         "timestamp":  "2026-12-18T14:41:56Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-3189b49",
                          "title":  "Release build-05c1b80: feat(discord): unify pipelines boards into sibling thr...",
                          "timestamp":  "2026-12-18T15:47:48Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-19T20:08:53Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-587ed36",
+                         "title":  "feat(discord): consolidate Platform channels into activity hubs (Phase 2) (#1...",
+                         "timestamp":  "2026-12-19T21:09:11Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
