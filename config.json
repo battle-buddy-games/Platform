@@ -47,20 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6c27a69",
-                         "title":  "Release build-8bb23b2: fix(home): move get-set-up tile into a third Welcome r...",
-                         "timestamp":  "2026-12-18T07:22:04Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
-                         "version":  "build-e818ffc",
-                         "title":  "Create news Platform activity update — 2026-12-18 (11:31 UTC)",
-                         "timestamp":  "2026-12-18T12:08:41Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-07a1dfc",
                          "title":  "Release build-e818ffc: Create news Platform activity update — 2026-12-18 (11:...",
                          "timestamp":  "2026-12-18T12:52:04Z",
@@ -183,6 +169,20 @@
                          "version":  "build-40e512f",
                          "title":  "feat(news): consolidate studio news groups into news-hub sibling threads (#1125)",
                          "timestamp":  "2026-12-19T18:23:19Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-de23d01",
+                         "title":  "feat(discord): consolidate studio metric desks into Studio Desks hub (#1124)",
+                         "timestamp":  "2026-12-19T19:03:43Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-d541f5b",
+                         "title":  "fix(news): order hub release threads in memory for SQLite (#1126)",
+                         "timestamp":  "2026-12-19T19:44:52Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
