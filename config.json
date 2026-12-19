@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-2b2ee50",
+                         "title":  "feat(desktop): inspect and pause background GitHub runners from the tray (#1096)",
+                         "timestamp":  "2026-12-17T23:44:07Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-3ff3255",
                          "title":  "Create news Platform activity update — 2026-12-17 (23:28 UTC)",
                          "timestamp":  "2026-12-18T00:07:47Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-19T00:55:16Z",
                          "environment":  "production",
                          "status":  "failed"
-                     },
-                     {
-                         "version":  "build-a0da04f",
-                         "title":  "fix(analytics): sync EF snapshot for StructuredAnalyticsEvent.ClientEventId (...",
-                         "timestamp":  "2026-12-19T01:23:27Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
