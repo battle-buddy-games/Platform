@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-3ff3255",
+                         "title":  "Create news Platform activity update — 2026-12-17 (23:28 UTC)",
+                         "timestamp":  "2026-12-18T00:07:47Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-6d29a8b",
                          "title":  "feat(sdk): restrict Assembly Basic and Final downloads by tier and project (#...",
                          "timestamp":  "2026-12-18T00:28:23Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-19T01:23:27Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-c723885",
-                         "title":  "feat(analytics): visualize playtime trends and player activity in existing da...",
-                         "timestamp":  "2026-12-19T02:54:25Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
