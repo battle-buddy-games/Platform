@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-8bb23b2",
+                         "title":  "fix(home): move get-set-up tile into a third Welcome row and retitle row 2 he...",
+                         "timestamp":  "2026-12-18T05:56:28Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-6c27a69",
                          "title":  "Release build-8bb23b2: fix(home): move get-set-up tile into a third Welcome r...",
                          "timestamp":  "2026-12-18T07:22:04Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-19T17:20:18Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-40e512f",
-                         "title":  "feat(news): consolidate studio news groups into news-hub sibling threads (#1125)",
-                         "timestamp":  "2026-12-19T18:23:19Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
