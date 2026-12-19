@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-93f833d",
-                         "title":  "Create news Platform activity update — 2026-12-17 (20:28 UTC)",
-                         "timestamp":  "2026-12-17T21:31:18Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-fde5cd3",
                          "title":  "feat(platform): expose self-scoped player role status API (#1095)",
                          "timestamp":  "2026-12-17T22:21:19Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-18T23:08:37Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-55e47bb",
+                         "title":  "feat(discord): consolidate platform activity streams into platform-activity h...",
+                         "timestamp":  "2026-12-18T23:59:57Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
