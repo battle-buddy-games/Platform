@@ -184,7 +184,7 @@
                          "title":  "feat(discord): consolidate Platform channels into activity hubs (Phase 2) (#1...",
                          "timestamp":  "2026-12-19T21:09:11Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
