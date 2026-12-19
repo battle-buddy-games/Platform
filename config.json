@@ -184,7 +184,7 @@
                          "title":  "feat(discord): consolidate docs feed into public docs hub (#1113)",
                          "timestamp":  "2026-12-19T00:55:16Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
