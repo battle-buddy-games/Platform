@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-07a1dfc",
+                         "title":  "Release build-e818ffc: Create news Platform activity update — 2026-12-18 (11:...",
+                         "timestamp":  "2026-12-18T12:52:04Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-05c1b80",
                          "title":  "feat(discord): unify pipelines boards into sibling threads (#1107)",
                          "timestamp":  "2026-12-18T14:41:56Z",
@@ -176,13 +183,6 @@
                          "version":  "build-d541f5b",
                          "title":  "fix(news): order hub release threads in memory for SQLite (#1126)",
                          "timestamp":  "2026-12-19T19:44:52Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-287f544",
-                         "title":  "feat(activity-feeds): consolidate Phase 1 feeds into hubs (#1127)",
-                         "timestamp":  "2026-12-19T20:08:53Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
