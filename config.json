@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-fde5cd3",
-                         "title":  "feat(platform): expose self-scoped player role status API (#1095)",
-                         "timestamp":  "2026-12-17T22:21:19Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-2b2ee50",
                          "title":  "feat(desktop): inspect and pause background GitHub runners from the tray (#1096)",
                          "timestamp":  "2026-12-17T23:44:07Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-18T23:59:57Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-8ea6aaf",
+                         "title":  "feat(discord): consolidate docs feed into public docs hub (#1113)",
+                         "timestamp":  "2026-12-19T00:55:16Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
