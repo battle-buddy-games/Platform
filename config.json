@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-4070e50",
-                         "title":  "Separate Partial-API-Safe and Final assembly grants and validate v3 archives ...",
-                         "timestamp":  "2026-12-18T03:20:10Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-828fc79",
                          "title":  "Expose current Windows playtest build and prevent late CI rollbacks (#1103)",
                          "timestamp":  "2026-12-18T05:27:50Z",
@@ -183,6 +176,13 @@
                          "version":  "build-4a66f6f",
                          "title":  "fix(discord): rename mapped role when its platform group is renamed (#1119)",
                          "timestamp":  "2026-12-19T04:35:29Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-f8f33bc",
+                         "title":  "feat(discord): unify editor activity and shared workspace into hubs (#1122)",
+                         "timestamp":  "2026-12-19T15:44:40Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
