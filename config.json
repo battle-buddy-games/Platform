@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-828fc79",
+                         "title":  "Expose current Windows playtest build and prevent late CI rollbacks (#1103)",
+                         "timestamp":  "2026-12-18T05:27:50Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-8bb23b2",
                          "title":  "fix(home): move get-set-up tile into a third Welcome row and retitle row 2 he...",
                          "timestamp":  "2026-12-18T05:56:28Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-19T15:44:40Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-b25caeb",
-                         "title":  "Create news Platform activity update — 2026-12-19 (16:50 UTC)",
-                         "timestamp":  "2026-12-19T17:20:18Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
