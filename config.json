@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6d29a8b",
-                         "title":  "feat(sdk): restrict Assembly Basic and Final downloads by tier and project (#...",
-                         "timestamp":  "2026-12-18T00:28:23Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-19e11b8",
                          "title":  "feat(platform): integrate Citizen Core and its game families across the catal...",
                          "timestamp":  "2026-12-18T01:15:19Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-19T02:54:25Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-320646c",
+                         "title":  "feat(catalogue): render the Endless Crusade quest flow as a chaptered view (#...",
+                         "timestamp":  "2026-12-19T03:37:40Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
