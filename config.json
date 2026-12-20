@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-55e47bb",
-                         "title":  "feat(discord): consolidate platform activity streams into platform-activity h...",
-                         "timestamp":  "2026-12-18T23:59:57Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-8ea6aaf",
                          "title":  "feat(discord): consolidate docs feed into public docs hub (#1113)",
                          "timestamp":  "2026-12-19T00:55:16Z",
@@ -183,6 +176,13 @@
                          "version":  "build-dce211b",
                          "title":  "Release build-9861b2d: feat(analytics): track sandbox product activity and pl...",
                          "timestamp":  "2026-12-20T06:45:58Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-30a7f1b",
+                         "title":  "Create news Platform activity update — 2026-12-20 (14:02 UTC)",
+                         "timestamp":  "2026-12-20T14:42:44Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
