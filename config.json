@@ -184,7 +184,7 @@
                          "title":  "feat(discord): Insider Docs program-group thread, Releases hub move, CI dispa...",
                          "timestamp":  "2026-12-20T04:01:46Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
