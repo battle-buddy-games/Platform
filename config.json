@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-77e3947",
+                         "title":  "feat(discord): unify media production feeds into one hub (#1108)",
+                         "timestamp":  "2026-12-18T20:11:37Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-66e4221",
                          "title":  "feat(discord): consolidate servers into one servers hub (#1109)",
                          "timestamp":  "2026-12-18T21:22:18Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-20T04:01:46Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-dca84bd",
-                         "title":  "Release build-8ee56f7: feat(discord): Insider Docs program-group thread, Rele...",
-                         "timestamp":  "2026-12-20T04:48:22Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
