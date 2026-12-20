@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-24c369d",
+                         "title":  "feat(discord): consolidate asset category listings into assets hub threads (#...",
+                         "timestamp":  "2026-12-18T23:08:37Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-55e47bb",
                          "title":  "feat(discord): consolidate platform activity streams into platform-activity h...",
                          "timestamp":  "2026-12-18T23:59:57Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-20T06:01:44Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-dce211b",
-                         "title":  "Release build-9861b2d: feat(analytics): track sandbox product activity and pl...",
-                         "timestamp":  "2026-12-20T06:45:58Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
