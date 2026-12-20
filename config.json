@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-8ea6aaf",
+                         "title":  "feat(discord): consolidate docs feed into public docs hub (#1113)",
+                         "timestamp":  "2026-12-19T00:55:16Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-a0da04f",
                          "title":  "fix(analytics): sync EF snapshot for StructuredAnalyticsEvent.ClientEventId (...",
                          "timestamp":  "2026-12-19T01:23:27Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-20T14:42:44Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-a9b29f9",
-                         "title":  "Create news Platform activity update — 2026-12-20 (23:04 UTC)",
-                         "timestamp":  "2026-12-20T23:25:39Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
