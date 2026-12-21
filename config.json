@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-c723885",
+                         "title":  "feat(analytics): visualize playtime trends and player activity in existing da...",
+                         "timestamp":  "2026-12-19T02:54:25Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-320646c",
                          "title":  "feat(catalogue): render the Endless Crusade quest flow as a chaptered view (#...",
                          "timestamp":  "2026-12-19T03:37:40Z",
@@ -176,13 +183,6 @@
                          "version":  "build-2bd5d9e",
                          "title":  "feat(discord): sync open tasks list into Work Management Tasks thread (#1133)",
                          "timestamp":  "2026-12-21T00:47:00Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-630e926",
-                         "title":  "fix(runners): match exact runner names before substring fallback (#1134)",
-                         "timestamp":  "2026-12-21T01:19:26Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
