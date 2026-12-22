@@ -184,7 +184,7 @@
                          "title":  "feat(news): add editorial catalog service",
                          "timestamp":  "2026-12-22T02:12:58Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
