@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-9861b2d",
-                         "title":  "feat(analytics): track sandbox product activity and playtime (#1132)",
-                         "timestamp":  "2026-12-20T06:01:44Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-dce211b",
                          "title":  "Release build-9861b2d: feat(analytics): track sandbox product activity and pl...",
                          "timestamp":  "2026-12-20T06:45:58Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-22T17:15:46Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-79d713e",
+                         "title":  "fix(buddy): bind Git to checkouts and repair tray and header behavior (#1143)",
+                         "timestamp":  "2026-12-22T17:46:10Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
