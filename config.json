@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-de23d01",
-                         "title":  "feat(discord): consolidate studio metric desks into Studio Desks hub (#1124)",
-                         "timestamp":  "2026-12-19T19:03:43Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-d541f5b",
                          "title":  "fix(news): order hub release threads in memory for SQLite (#1126)",
                          "timestamp":  "2026-12-19T19:44:52Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-22T02:12:58Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-ab36218",
+                         "title":  "Merge remote-tracking branch \u0027origin/main\u0027 into HEAD",
+                         "timestamp":  "2026-12-22T02:29:58Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
