@@ -47,20 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-a9b29f9",
-                         "title":  "Create news Platform activity update — 2026-12-20 (23:04 UTC)",
-                         "timestamp":  "2026-12-20T23:25:39Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-2bd5d9e",
-                         "title":  "feat(discord): sync open tasks list into Work Management Tasks thread (#1133)",
-                         "timestamp":  "2026-12-21T00:47:00Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-630e926",
                          "title":  "fix(runners): match exact runner names before substring fallback (#1134)",
                          "timestamp":  "2026-12-21T01:19:26Z",
@@ -185,6 +171,20 @@
                          "timestamp":  "2026-12-22T20:39:08Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-d3cf145",
+                         "title":  "feat(capture): review recordings by run with chapters and quality telemetry (...",
+                         "timestamp":  "2026-12-22T21:58:53Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-05da4ea",
+                         "title":  "Merge pull request #1156 from frostebite/fix/audit-worktree-scope-20261222",
+                         "timestamp":  "2026-12-22T22:30:33Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
