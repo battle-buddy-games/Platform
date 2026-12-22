@@ -184,7 +184,7 @@
                          "title":  "feat(news): unify product stories, editorial scheduling, discovery and Discor...",
                          "timestamp":  "2026-12-22T15:32:18Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
