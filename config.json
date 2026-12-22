@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-40e512f",
-                         "title":  "feat(news): consolidate studio news groups into news-hub sibling threads (#1125)",
-                         "timestamp":  "2026-12-19T18:23:19Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-de23d01",
                          "title":  "feat(discord): consolidate studio metric desks into Studio Desks hub (#1124)",
                          "timestamp":  "2026-12-19T19:03:43Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-22T01:09:18Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-5802d70",
+                         "title":  "feat(news): add editorial catalog service",
+                         "timestamp":  "2026-12-22T02:12:58Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
