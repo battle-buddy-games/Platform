@@ -184,7 +184,7 @@
                          "title":  "Merge pull request #1156 from frostebite/fix/audit-worktree-scope-20261222",
                          "timestamp":  "2026-12-22T22:30:33Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
