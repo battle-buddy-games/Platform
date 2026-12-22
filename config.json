@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-d541f5b",
-                         "title":  "fix(news): order hub release threads in memory for SQLite (#1126)",
-                         "timestamp":  "2026-12-19T19:44:52Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-287f544",
                          "title":  "feat(activity-feeds): consolidate Phase 1 feeds into hubs (#1127)",
                          "timestamp":  "2026-12-19T20:08:53Z",
@@ -183,6 +176,13 @@
                          "version":  "build-ab36218",
                          "title":  "Merge remote-tracking branch \u0027origin/main\u0027 into HEAD",
                          "timestamp":  "2026-12-22T02:29:58Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-36420a0",
+                         "title":  "Clarify downloads and de-emphasize CLI utilities",
+                         "timestamp":  "2026-12-22T04:19:48Z",
                          "environment":  "production",
                          "status":  "failed"
                      }
