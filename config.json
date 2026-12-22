@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-8ee56f7",
+                         "title":  "feat(discord): Insider Docs program-group thread, Releases hub move, CI dispa...",
+                         "timestamp":  "2026-12-20T04:01:46Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-dca84bd",
                          "title":  "Release build-8ee56f7: feat(discord): Insider Docs program-group thread, Rele...",
                          "timestamp":  "2026-12-20T04:48:22Z",
@@ -176,13 +183,6 @@
                          "version":  "build-b381661",
                          "title":  "feat(news): unify product stories, editorial scheduling, discovery and Discor...",
                          "timestamp":  "2026-12-22T15:32:18Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-4aac936",
-                         "title":  "feat(buddy): share Launchpad between Home and the desktop startup window (#1142)",
-                         "timestamp":  "2026-12-22T16:06:31Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
