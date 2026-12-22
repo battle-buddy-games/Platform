@@ -184,7 +184,7 @@
                          "title":  "Merge pull request #1148 from frostebite/feature/towec-shared-world",
                          "timestamp":  "2026-12-22T20:39:08Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
