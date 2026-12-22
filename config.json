@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-b25caeb",
-                         "title":  "Create news Platform activity update — 2026-12-19 (16:50 UTC)",
-                         "timestamp":  "2026-12-19T17:20:18Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-40e512f",
                          "title":  "feat(news): consolidate studio news groups into news-hub sibling threads (#1125)",
                          "timestamp":  "2026-12-19T18:23:19Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-21T09:25:32Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-fb45616",
+                         "title":  "feat(analytics): include Steam build in playtime records",
+                         "timestamp":  "2026-12-22T01:09:18Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
