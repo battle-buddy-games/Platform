@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-fa3a0ca",
-                         "title":  "Release build-587ed36: feat(discord): consolidate Platform channels into acti...",
-                         "timestamp":  "2026-12-19T21:34:41Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-572520b",
                          "title":  "feat(discord): consolidate Studio engagement and learn into public Studio hub...",
                          "timestamp":  "2026-12-19T22:16:17Z",
@@ -184,7 +177,14 @@
                          "title":  "Give Home and About distinct starting points and direct public tour access",
                          "timestamp":  "2026-12-22T05:23:26Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-2b7c8ab",
+                         "title":  "fix(buddy-desktop): isolate Git and SDK windows and preserve user input (#1140)",
+                         "timestamp":  "2026-12-22T06:27:46Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
