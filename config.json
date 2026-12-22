@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-dca84bd",
-                         "title":  "Release build-8ee56f7: feat(discord): Insider Docs program-group thread, Rele...",
-                         "timestamp":  "2026-12-20T04:48:22Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-9861b2d",
                          "title":  "feat(analytics): track sandbox product activity and playtime (#1132)",
                          "timestamp":  "2026-12-20T06:01:44Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-22T16:06:31Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-32962a2",
+                         "title":  "fix(ci): remove stale screenshot toggle after Ops hub migration (#1145)",
+                         "timestamp":  "2026-12-22T17:15:46Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
