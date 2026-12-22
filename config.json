@@ -184,7 +184,7 @@
                          "title":  "feat(security): enforce session, workspace and automation boundaries before p...",
                          "timestamp":  "2026-12-22T14:17:00Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
