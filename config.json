@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-36420a0",
+                         "title":  "Clarify downloads and de-emphasize CLI utilities",
+                         "timestamp":  "2026-12-22T04:19:48Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-e411a30",
                          "title":  "Show ongoing playtest channels and manage subscriptions",
                          "timestamp":  "2026-12-22T04:21:26Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-23T08:38:28Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-c09d592",
-                         "title":  "Release build-f66ca70: feat(builds): report active minutes for a stable EC SD...",
-                         "timestamp":  "2026-12-23T10:01:12Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
