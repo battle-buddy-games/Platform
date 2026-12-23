@@ -184,7 +184,7 @@
                          "title":  "Release build-809ac98: chore(cd): retire the matching local Inspector thread ...",
                          "timestamp":  "2026-12-23T01:01:04Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
