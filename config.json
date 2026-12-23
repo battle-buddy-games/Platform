@@ -184,7 +184,7 @@
                          "title":  "fix(cd): qualify the live dashboard without assuming a linked Actions identit...",
                          "timestamp":  "2026-12-23T12:17:13Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
