@@ -47,20 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-c6c2164",
-                         "title":  "feat(security): enforce session, workspace and automation boundaries before p...",
-                         "timestamp":  "2026-12-22T14:17:00Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
-                         "version":  "build-b381661",
-                         "title":  "feat(news): unify product stories, editorial scheduling, discovery and Discor...",
-                         "timestamp":  "2026-12-22T15:32:18Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-4aac936",
                          "title":  "feat(buddy): share Launchpad between Home and the desktop startup window (#1142)",
                          "timestamp":  "2026-12-22T16:06:31Z",
@@ -185,6 +171,20 @@
                          "timestamp":  "2026-12-23T13:37:29Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-e740da4",
+                         "title":  "feat(ci): bind automatic investigations to an authorized live harness",
+                         "timestamp":  "2026-12-23T15:23:08Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-faa6e5f",
+                         "title":  "feat(projects): filter test suites and request editor runs by profile",
+                         "timestamp":  "2026-12-23T16:09:51Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
