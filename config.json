@@ -184,7 +184,7 @@
                          "title":  "feat(ci): bind automatic investigations to an authorized live harness",
                          "timestamp":  "2026-12-23T15:23:08Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
