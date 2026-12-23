@@ -47,6 +47,20 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-4aac936",
+                         "title":  "feat(buddy): share Launchpad between Home and the desktop startup window (#1142)",
+                         "timestamp":  "2026-12-22T16:06:31Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-32962a2",
+                         "title":  "fix(ci): remove stale screenshot toggle after Ops hub migration (#1145)",
+                         "timestamp":  "2026-12-22T17:15:46Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-79d713e",
                          "title":  "fix(buddy): bind Git to checkouts and repair tray and header behavior (#1143)",
                          "timestamp":  "2026-12-22T17:46:10Z",
@@ -171,20 +185,6 @@
                          "timestamp":  "2026-12-23T16:09:51Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-03c87ef",
-                         "title":  "Release build-faa6e5f: feat(projects): filter test suites and request editor ...",
-                         "timestamp":  "2026-12-23T17:13:35Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-41291ba",
-                         "title":  "perf(ci): render the Pages summary without a second runner slot (#1175)",
-                         "timestamp":  "2026-12-23T18:00:37Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
