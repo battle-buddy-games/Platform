@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-ab36218",
-                         "title":  "Merge remote-tracking branch \u0027origin/main\u0027 into HEAD",
-                         "timestamp":  "2026-12-22T02:29:58Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-36420a0",
                          "title":  "Clarify downloads and de-emphasize CLI utilities",
                          "timestamp":  "2026-12-22T04:19:48Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-23T08:17:08Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-f66ca70",
+                         "title":  "feat(builds): report active minutes for a stable EC SDK revision (#1162)",
+                         "timestamp":  "2026-12-23T08:38:28Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
