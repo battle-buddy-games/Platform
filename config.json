@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e411a30",
-                         "title":  "Show ongoing playtest channels and manage subscriptions",
-                         "timestamp":  "2026-12-22T04:21:26Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-70b6db2",
                          "title":  "Give Home and About distinct starting points and direct public tour access",
                          "timestamp":  "2026-12-22T05:23:26Z",
@@ -183,6 +176,13 @@
                          "version":  "build-c09d592",
                          "title":  "Release build-f66ca70: feat(builds): report active minutes for a stable EC SD...",
                          "timestamp":  "2026-12-23T10:01:12Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-b42d0fd",
+                         "title":  "Release build-c09d592: Release build-f66ca70: feat(builds): report active min...",
+                         "timestamp":  "2026-12-23T10:59:24Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
