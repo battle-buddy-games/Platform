@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-2b7c8ab",
+                         "title":  "fix(buddy-desktop): isolate Git and SDK windows and preserve user input (#1140)",
+                         "timestamp":  "2026-12-22T06:27:46Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-c6c2164",
                          "title":  "feat(security): enforce session, workspace and automation boundaries before p...",
                          "timestamp":  "2026-12-22T14:17:00Z",
@@ -176,13 +183,6 @@
                          "version":  "build-2720e42",
                          "title":  "fix(cd): qualify the live dashboard without assuming a linked Actions identit...",
                          "timestamp":  "2026-12-23T12:17:13Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
-                         "version":  "build-1c73232",
-                         "title":  "Connect Cinematic Studio to local shotbooks, 60 fps reviews and Unity manifes...",
-                         "timestamp":  "2026-12-23T13:37:29Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
