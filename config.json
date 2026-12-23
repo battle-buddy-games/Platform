@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-914e1de",
+                         "title":  "feat(news): add human-AI content workflows with explicit model runs (#1137)",
+                         "timestamp":  "2026-12-21T03:31:22Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-8b7caf8",
                          "title":  "chore(news): remove auto-published Platform activity posts (#1138)",
                          "timestamp":  "2026-12-21T09:25:32Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-23T00:32:58Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-8d01462",
-                         "title":  "Release build-809ac98: chore(cd): retire the matching local Inspector thread ...",
-                         "timestamp":  "2026-12-23T01:01:04Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
