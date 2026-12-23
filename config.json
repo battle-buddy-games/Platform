@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-8b7caf8",
-                         "title":  "chore(news): remove auto-published Platform activity posts (#1138)",
-                         "timestamp":  "2026-12-21T09:25:32Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-fb45616",
                          "title":  "feat(analytics): include Steam build in playtime records",
                          "timestamp":  "2026-12-22T01:09:18Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-23T01:01:04Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-5b3865e",
+                         "title":  "chore(cd): test anonymous and authenticated SDK listings separately (#1160)",
+                         "timestamp":  "2026-12-23T02:04:16Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
