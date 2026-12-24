@@ -184,7 +184,7 @@
                          "title":  "Release build-40d702c: fix(router): stream CI artifact uploads within the pla...",
                          "timestamp":  "2026-12-24T20:47:14Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
