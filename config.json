@@ -184,7 +184,7 @@
                          "title":  "fix(router): stream CI artifact uploads within the platform limit (#1182)",
                          "timestamp":  "2026-12-24T16:52:52Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
