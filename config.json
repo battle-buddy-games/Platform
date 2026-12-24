@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-d3cf145",
-                         "title":  "feat(capture): review recordings by run with chapters and quality telemetry (...",
-                         "timestamp":  "2026-12-22T21:58:53Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-05da4ea",
                          "title":  "Merge pull request #1156 from frostebite/fix/audit-worktree-scope-20261222",
                          "timestamp":  "2026-12-22T22:30:33Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-24T14:06:59Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-40d702c",
+                         "title":  "fix(router): stream CI artifact uploads within the platform limit (#1182)",
+                         "timestamp":  "2026-12-24T16:52:52Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
