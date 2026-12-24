@@ -20,7 +20,7 @@
     "cloudflareTunnels":  [
                               {
                                   "name":  "cloud",
-                                  "address":  "https://handling-national-trend-queue.trycloudflare.com"
+                                  "address":  "https://bloom-owner-subsidiary-alternatively.trycloudflare.com"
                               },
                               {
                                   "name":  "local-cloud",
