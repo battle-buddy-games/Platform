@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-05da4ea",
-                         "title":  "Merge pull request #1156 from frostebite/fix/audit-worktree-scope-20261222",
-                         "timestamp":  "2026-12-22T22:30:33Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-af2161a",
                          "title":  "feat(chat): clarify evaluation results and recover longer transcripts (#1001)",
                          "timestamp":  "2026-12-22T23:22:04Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-24T16:52:52Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-3348ddd",
+                         "title":  "Release build-40d702c: fix(router): stream CI artifact uploads within the pla...",
+                         "timestamp":  "2026-12-24T20:47:14Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
