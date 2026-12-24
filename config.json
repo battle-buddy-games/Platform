@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-af2161a",
-                         "title":  "feat(chat): clarify evaluation results and recover longer transcripts (#1001)",
-                         "timestamp":  "2026-12-22T23:22:04Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-809ac98",
                          "title":  "chore(cd): retire the matching local Inspector thread expectation (#1159)",
                          "timestamp":  "2026-12-23T00:32:58Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-24T20:47:14Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-d835292",
+                         "title":  "Release build-3348ddd: Release build-40d702c: fix(router): stream CI artifact...",
+                         "timestamp":  "2026-12-24T23:02:15Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
