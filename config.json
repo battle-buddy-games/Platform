@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e740da4",
-                         "title":  "feat(ci): bind automatic investigations to an authorized live harness",
-                         "timestamp":  "2026-12-23T15:23:08Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-faa6e5f",
                          "title":  "feat(projects): filter test suites and request editor runs by profile",
                          "timestamp":  "2026-12-23T16:09:51Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-25T18:59:55Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-314e765",
+                         "title":  "Expose public build activity to Steam players",
+                         "timestamp":  "2026-12-25T20:23:18Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
