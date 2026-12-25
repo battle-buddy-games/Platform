@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-809ac98",
-                         "title":  "chore(cd): retire the matching local Inspector thread expectation (#1159)",
-                         "timestamp":  "2026-12-23T00:32:58Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-8d01462",
                          "title":  "Release build-809ac98: chore(cd): retire the matching local Inspector thread ...",
                          "timestamp":  "2026-12-23T01:01:04Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-24T23:02:15Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-e5383ae",
+                         "title":  "Create news Daily development heartbeat — 2026-12-24",
+                         "timestamp":  "2026-12-25T01:31:25Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
