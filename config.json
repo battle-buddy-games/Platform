@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-77441fa",
-                         "title":  "chore(cd): exercise current pipelines hub and resolve status through register...",
-                         "timestamp":  "2026-12-23T06:46:12Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-7c59b96",
                          "title":  "Release build-77441fa: chore(cd): exercise current pipelines hub and resolve ...",
                          "timestamp":  "2026-12-23T08:17:08Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-25T02:25:57Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-a1ee5ec",
+                         "title":  "Allow linked Steam admins to view build activity",
+                         "timestamp":  "2026-12-25T14:41:16Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
