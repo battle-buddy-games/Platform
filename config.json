@@ -184,7 +184,7 @@
                          "title":  "fix(tests): supply identity manager to playtest builds controller",
                          "timestamp":  "2026-12-25T15:50:21Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
