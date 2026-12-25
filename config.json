@@ -184,7 +184,7 @@
                          "title":  "fix(tests): verify read-only CI suite catalogue for admins",
                          "timestamp":  "2026-12-25T16:58:44Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
