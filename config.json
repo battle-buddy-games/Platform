@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-f66ca70",
-                         "title":  "feat(builds): report active minutes for a stable EC SDK revision (#1162)",
-                         "timestamp":  "2026-12-23T08:38:28Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-c09d592",
                          "title":  "Release build-f66ca70: feat(builds): report active minutes for a stable EC SD...",
                          "timestamp":  "2026-12-23T10:01:12Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-25T14:59:44Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-5414c65",
+                         "title":  "fix(tests): supply identity manager to playtest builds controller",
+                         "timestamp":  "2026-12-25T15:50:21Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
