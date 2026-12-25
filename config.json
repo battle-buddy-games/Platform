@@ -184,7 +184,7 @@
                          "title":  "Allow linked Steam admins to view build activity",
                          "timestamp":  "2026-12-25T14:41:16Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
