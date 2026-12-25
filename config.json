@@ -184,7 +184,7 @@
                          "title":  "Release build-c298a62: Release build-e5383ae: Create news Daily development h...",
                          "timestamp":  "2026-12-25T02:25:57Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
