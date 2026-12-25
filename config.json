@@ -184,7 +184,7 @@
                          "title":  "Create news Daily development heartbeat — 2026-12-24",
                          "timestamp":  "2026-12-25T01:31:25Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
