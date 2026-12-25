@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-b42d0fd",
+                         "title":  "Release build-c09d592: Release build-f66ca70: feat(builds): report active min...",
+                         "timestamp":  "2026-12-23T10:59:24Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-2720e42",
                          "title":  "fix(cd): qualify the live dashboard without assuming a linked Actions identit...",
                          "timestamp":  "2026-12-23T12:17:13Z",
@@ -176,13 +183,6 @@
                          "version":  "build-404f9b2",
                          "title":  "Release build-5414c65: fix(tests): supply identity manager to playtest builds...",
                          "timestamp":  "2026-12-25T16:27:28Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
-                         "version":  "build-f806dd6",
-                         "title":  "fix(tests): verify read-only CI suite catalogue for admins",
-                         "timestamp":  "2026-12-25T16:58:44Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
