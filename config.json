@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-1c73232",
-                         "title":  "Connect Cinematic Studio to local shotbooks, 60 fps reviews and Unity manifes...",
-                         "timestamp":  "2026-12-23T13:37:29Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-e740da4",
                          "title":  "feat(ci): bind automatic investigations to an authorized live harness",
                          "timestamp":  "2026-12-23T15:23:08Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-25T18:22:28Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-2b8870a",
+                         "title":  "Honor linked Steam admins in start-menu build activity",
+                         "timestamp":  "2026-12-25T18:59:55Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
