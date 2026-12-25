@@ -184,7 +184,7 @@
                          "title":  "Release build-5414c65: fix(tests): supply identity manager to playtest builds...",
                          "timestamp":  "2026-12-25T16:27:28Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
