@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-5b3865e",
-                         "title":  "chore(cd): test anonymous and authenticated SDK listings separately (#1160)",
-                         "timestamp":  "2026-12-23T02:04:16Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-77441fa",
                          "title":  "chore(cd): exercise current pipelines hub and resolve status through register...",
                          "timestamp":  "2026-12-23T06:46:12Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-25T01:47:25Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-c49c646",
+                         "title":  "Release build-c298a62: Release build-e5383ae: Create news Daily development h...",
+                         "timestamp":  "2026-12-25T02:25:57Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
