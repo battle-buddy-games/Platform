@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-2720e42",
+                         "title":  "fix(cd): qualify the live dashboard without assuming a linked Actions identit...",
+                         "timestamp":  "2026-12-23T12:17:13Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-1c73232",
                          "title":  "Connect Cinematic Studio to local shotbooks, 60 fps reviews and Unity manifes...",
                          "timestamp":  "2026-12-23T13:37:29Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-25T16:58:44Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-8420474",
-                         "title":  "Remove malformed sync path",
-                         "timestamp":  "2026-12-25T18:22:28Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
