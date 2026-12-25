@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-faa6e5f",
-                         "title":  "feat(projects): filter test suites and request editor runs by profile",
-                         "timestamp":  "2026-12-23T16:09:51Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-03c87ef",
                          "title":  "Release build-faa6e5f: feat(projects): filter test suites and request editor ...",
                          "timestamp":  "2026-12-23T17:13:35Z",
@@ -183,6 +176,13 @@
                          "version":  "build-314e765",
                          "title":  "Expose public build activity to Steam players",
                          "timestamp":  "2026-12-25T20:23:18Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-1e27ed6",
+                         "title":  "feat(builds): map Steam builds to source commits",
+                         "timestamp":  "2026-12-25T21:52:54Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
