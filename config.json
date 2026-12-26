@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-d835292",
-                         "title":  "Release build-3348ddd: Release build-40d702c: fix(router): stream CI artifact...",
-                         "timestamp":  "2026-12-24T23:02:15Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-e5383ae",
                          "title":  "Create news Daily development heartbeat — 2026-12-24",
                          "timestamp":  "2026-12-25T01:31:25Z",
@@ -183,6 +176,13 @@
                          "version":  "build-e71dfd8",
                          "title":  "chore: refresh playtime rollups more often",
                          "timestamp":  "2026-12-26T15:48:43Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-74e7a56",
+                         "title":  "Release build-e71dfd8: chore: refresh playtime rollups more often [skip ci]",
+                         "timestamp":  "2026-12-26T19:41:53Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
