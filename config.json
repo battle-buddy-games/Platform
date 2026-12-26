@@ -47,6 +47,20 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-40d702c",
+                         "title":  "fix(router): stream CI artifact uploads within the platform limit (#1182)",
+                         "timestamp":  "2026-12-24T16:52:52Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-3348ddd",
+                         "title":  "Release build-40d702c: fix(router): stream CI artifact uploads within the pla...",
+                         "timestamp":  "2026-12-24T20:47:14Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-d835292",
                          "title":  "Release build-3348ddd: Release build-40d702c: fix(router): stream CI artifact...",
                          "timestamp":  "2026-12-24T23:02:15Z",
@@ -171,20 +185,6 @@
                          "timestamp":  "2026-12-26T13:50:31Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-b20f8b3",
-                         "title":  "Release build-bcb7ff9: Release build-ee36736: test: verify build commit messa...",
-                         "timestamp":  "2026-12-26T14:59:54Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-e71dfd8",
-                         "title":  "chore: refresh playtime rollups more often",
-                         "timestamp":  "2026-12-26T15:48:43Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
