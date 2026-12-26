@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-37b3605",
-                         "title":  "fix(sdk): stage assemblies from confirmed full ZIP uploads (#1179)",
-                         "timestamp":  "2026-12-24T14:06:59Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-40d702c",
                          "title":  "fix(router): stream CI artifact uploads within the platform limit (#1182)",
                          "timestamp":  "2026-12-24T16:52:52Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-26T02:57:08Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-bcb7ff9",
+                         "title":  "Release build-ee36736: test: verify build commit message visibility [skip ci]",
+                         "timestamp":  "2026-12-26T13:50:31Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
