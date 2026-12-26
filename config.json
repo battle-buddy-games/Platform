@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-03c87ef",
+                         "title":  "Release build-faa6e5f: feat(projects): filter test suites and request editor ...",
+                         "timestamp":  "2026-12-23T17:13:35Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-41291ba",
                          "title":  "perf(ci): render the Pages summary without a second runner slot (#1175)",
                          "timestamp":  "2026-12-23T18:00:37Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-25T21:52:54Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-acc8325",
-                         "title":  "feat: allow public build history without Steam sign-in",
-                         "timestamp":  "2026-12-26T00:26:06Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
