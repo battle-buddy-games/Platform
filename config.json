@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-3348ddd",
-                         "title":  "Release build-40d702c: fix(router): stream CI artifact uploads within the pla...",
-                         "timestamp":  "2026-12-24T20:47:14Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-d835292",
                          "title":  "Release build-3348ddd: Release build-40d702c: fix(router): stream CI artifact...",
                          "timestamp":  "2026-12-24T23:02:15Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-26T14:59:54Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-e71dfd8",
+                         "title":  "chore: refresh playtime rollups more often",
+                         "timestamp":  "2026-12-26T15:48:43Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
