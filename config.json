@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-41291ba",
-                         "title":  "perf(ci): render the Pages summary without a second runner slot (#1175)",
-                         "timestamp":  "2026-12-23T18:00:37Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-e0dfa57",
                          "title":  "Release build-41291ba: perf(ci): render the Pages summary without a second ru...",
                          "timestamp":  "2026-12-23T20:07:45Z",
@@ -183,6 +176,13 @@
                          "version":  "build-acc8325",
                          "title":  "feat: allow public build history without Steam sign-in",
                          "timestamp":  "2026-12-26T00:26:06Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-6dd1c6e",
+                         "title":  "fix: mark anonymous build minutes unavailable",
+                         "timestamp":  "2026-12-26T01:01:10Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
