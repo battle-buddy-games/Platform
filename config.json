@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-bbf4bee",
-                         "title":  "fix(ops): verify active snapshots and report rotated log coverage (#1176)",
-                         "timestamp":  "2026-12-24T13:13:45Z",
-                         "environment":  "production",
-                         "status":  "deploying"
-                     },
-                     {
                          "version":  "build-37b3605",
                          "title":  "fix(sdk): stage assemblies from confirmed full ZIP uploads (#1179)",
                          "timestamp":  "2026-12-24T14:06:59Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-26T02:02:18Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-ee36736",
+                         "title":  "test: verify build commit message visibility",
+                         "timestamp":  "2026-12-26T02:57:08Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
