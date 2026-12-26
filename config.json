@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e0dfa57",
-                         "title":  "Release build-41291ba: perf(ci): render the Pages summary without a second ru...",
-                         "timestamp":  "2026-12-23T20:07:45Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-bbf4bee",
                          "title":  "fix(ops): verify active snapshots and report rotated log coverage (#1176)",
                          "timestamp":  "2026-12-24T13:13:45Z",
@@ -183,6 +176,13 @@
                          "version":  "build-6dd1c6e",
                          "title":  "fix: mark anonymous build minutes unavailable",
                          "timestamp":  "2026-12-26T01:01:10Z",
+                         "environment":  "production",
+                         "status":  "deploying"
+                     },
+                     {
+                         "version":  "build-7323163",
+                         "title":  "fix: keep playtest registration out of private build history",
+                         "timestamp":  "2026-12-26T02:02:18Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
