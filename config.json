@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-e5383ae",
+                         "title":  "Create news Daily development heartbeat — 2026-12-24",
+                         "timestamp":  "2026-12-25T01:31:25Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-c298a62",
                          "title":  "Release build-e5383ae: Create news Daily development heartbeat — 2026-12-24 [...",
                          "timestamp":  "2026-12-25T01:47:25Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-26T19:41:53Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-fa3197c",
-                         "title":  "Release build-74e7a56: Release build-e71dfd8: chore: refresh playtime rollups...",
-                         "timestamp":  "2026-12-26T23:07:48Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
