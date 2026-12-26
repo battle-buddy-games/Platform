@@ -184,7 +184,7 @@
                          "title":  "feat: allow public build history without Steam sign-in",
                          "timestamp":  "2026-12-26T00:26:06Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
