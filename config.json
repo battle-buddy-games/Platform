@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-4b735f7",
+                         "title":  "Release build-a1ee5ec: Allow linked Steam admins to view build activity [skip...",
+                         "timestamp":  "2026-12-25T14:59:44Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-5414c65",
                          "title":  "fix(tests): supply identity manager to playtest builds controller",
                          "timestamp":  "2026-12-25T15:50:21Z",
@@ -176,13 +183,6 @@
                          "version":  "build-c743f39",
                          "title":  "Merge pull request #1184 from frostebite/fix/towec-ci-world-health",
                          "timestamp":  "2026-12-27T20:19:36Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-f2d906d",
-                         "title":  "Merge pull request #1186 from frostebite/fix/router-reload-lookup",
-                         "timestamp":  "2026-12-27T21:09:45Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
