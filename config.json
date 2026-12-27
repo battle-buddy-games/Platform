@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-a1ee5ec",
-                         "title":  "Allow linked Steam admins to view build activity",
-                         "timestamp":  "2026-12-25T14:41:16Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-4b735f7",
                          "title":  "Release build-a1ee5ec: Allow linked Steam admins to view build activity [skip...",
                          "timestamp":  "2026-12-25T14:59:44Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-27T16:04:48Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-c743f39",
+                         "title":  "Merge pull request #1184 from frostebite/fix/towec-ci-world-health",
+                         "timestamp":  "2026-12-27T20:19:36Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
