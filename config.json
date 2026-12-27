@@ -184,7 +184,7 @@
                          "title":  "Merge pull request #1184 from frostebite/fix/towec-ci-world-health",
                          "timestamp":  "2026-12-27T20:19:36Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
