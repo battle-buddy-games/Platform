@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-404f9b2",
-                         "title":  "Release build-5414c65: fix(tests): supply identity manager to playtest builds...",
-                         "timestamp":  "2026-12-25T16:27:28Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-f806dd6",
                          "title":  "fix(tests): verify read-only CI suite catalogue for admins",
                          "timestamp":  "2026-12-25T16:58:44Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-27T22:28:26Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-8e38644",
+                         "title":  "Merge pull request #1188 from frostebite/fix/towec-sandbox-ticket",
+                         "timestamp":  "2026-12-27T23:32:15Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
