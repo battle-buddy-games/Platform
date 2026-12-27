@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-c49c646",
+                         "title":  "Release build-c298a62: Release build-e5383ae: Create news Daily development h...",
+                         "timestamp":  "2026-12-25T02:25:57Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-a1ee5ec",
                          "title":  "Allow linked Steam admins to view build activity",
                          "timestamp":  "2026-12-25T14:41:16Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-27T02:30:40Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-22d7ca2",
-                         "title":  "Release build-167f4a3: Create news Weekly development heartbeat — 2026-12-14 ...",
-                         "timestamp":  "2026-12-27T16:04:48Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
