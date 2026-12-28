@@ -184,7 +184,7 @@
                          "title":  "Release build-e614d92: Merge pull request #1189 from frostebite/fix/towec-wor...",
                          "timestamp":  "2026-12-28T02:48:38Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
