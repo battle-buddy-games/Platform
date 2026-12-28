@@ -184,7 +184,7 @@
                          "title":  "Merge pull request #1189 from frostebite/fix/towec-world-run-order",
                          "timestamp":  "2026-12-28T00:34:01Z",
                          "environment":  "production",
-                         "status":  "failed"
+                         "status":  "deployed"
                      }
                  ]
 }
