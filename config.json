@@ -184,7 +184,7 @@
                          "title":  "Merge pull request #1191 from frostebite/fix/towec-steam-directory",
                          "timestamp":  "2026-12-28T18:50:01Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
