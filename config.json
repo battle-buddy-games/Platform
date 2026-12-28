@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-314e765",
-                         "title":  "Expose public build activity to Steam players",
-                         "timestamp":  "2026-12-25T20:23:18Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-1e27ed6",
                          "title":  "feat(builds): map Steam builds to source commits",
                          "timestamp":  "2026-12-25T21:52:54Z",
@@ -183,6 +176,13 @@
                          "version":  "build-86c7b15",
                          "title":  "Merge pull request #1190 from frostebite/fix/ec-steam-server-runtime",
                          "timestamp":  "2026-12-28T17:29:00Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-69dba17",
+                         "title":  "Merge pull request #1191 from frostebite/fix/towec-steam-directory",
+                         "timestamp":  "2026-12-28T18:50:01Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
