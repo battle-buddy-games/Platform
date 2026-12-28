@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-2b8870a",
+                         "title":  "Honor linked Steam admins in start-menu build activity",
+                         "timestamp":  "2026-12-25T18:59:55Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-314e765",
                          "title":  "Expose public build activity to Steam players",
                          "timestamp":  "2026-12-25T20:23:18Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-28T02:48:38Z",
                          "environment":  "production",
                          "status":  "failed"
-                     },
-                     {
-                         "version":  "build-86c7b15",
-                         "title":  "Merge pull request #1190 from frostebite/fix/ec-steam-server-runtime",
-                         "timestamp":  "2026-12-28T17:29:00Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
