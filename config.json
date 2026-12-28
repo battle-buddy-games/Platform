@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-f806dd6",
-                         "title":  "fix(tests): verify read-only CI suite catalogue for admins",
-                         "timestamp":  "2026-12-25T16:58:44Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-8420474",
                          "title":  "Remove malformed sync path",
                          "timestamp":  "2026-12-25T18:22:28Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-27T23:32:15Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-e614d92",
+                         "title":  "Merge pull request #1189 from frostebite/fix/towec-world-run-order",
+                         "timestamp":  "2026-12-28T00:34:01Z",
+                         "environment":  "production",
+                         "status":  "failed"
                      }
                  ]
 }
