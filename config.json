@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-8420474",
-                         "title":  "Remove malformed sync path",
-                         "timestamp":  "2026-12-25T18:22:28Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-2b8870a",
                          "title":  "Honor linked Steam admins in start-menu build activity",
                          "timestamp":  "2026-12-25T18:59:55Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-28T00:34:01Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-c441948",
+                         "title":  "Release build-e614d92: Merge pull request #1189 from frostebite/fix/towec-wor...",
+                         "timestamp":  "2026-12-28T02:48:38Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
