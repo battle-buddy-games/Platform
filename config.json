@@ -184,7 +184,7 @@
                          "title":  "Release build-15173d6: feat(wiki): show Guide story numbers, decree and indep...",
                          "timestamp":  "2026-12-29T01:54:58Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
