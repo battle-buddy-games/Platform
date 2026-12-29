@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6dd1c6e",
-                         "title":  "fix: mark anonymous build minutes unavailable",
-                         "timestamp":  "2026-12-26T01:01:10Z",
-                         "environment":  "production",
-                         "status":  "deploying"
-                     },
-                     {
                          "version":  "build-7323163",
                          "title":  "fix: keep playtest registration out of private build history",
                          "timestamp":  "2026-12-26T02:02:18Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-29T01:54:58Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-ec68097",
+                         "title":  "Merge pull request #1199 from frostebite/fix/late-world-recovery",
+                         "timestamp":  "2026-12-29T05:11:17Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
