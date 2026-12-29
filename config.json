@@ -184,7 +184,7 @@
                          "title":  "Release build-f184ba2: Create news TurnOfWar/endless-crusade: balance changes...",
                          "timestamp":  "2026-12-29T22:42:35Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
