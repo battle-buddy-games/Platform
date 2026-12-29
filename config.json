@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-bcb7ff9",
-                         "title":  "Release build-ee36736: test: verify build commit message visibility [skip ci]",
-                         "timestamp":  "2026-12-26T13:50:31Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-b20f8b3",
                          "title":  "Release build-bcb7ff9: Release build-ee36736: test: verify build commit messa...",
                          "timestamp":  "2026-12-26T14:59:54Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-29T18:22:15Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-8f098bc",
+                         "title":  "Release build-f184ba2: Create news TurnOfWar/endless-crusade: balance changes...",
+                         "timestamp":  "2026-12-29T22:42:35Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
