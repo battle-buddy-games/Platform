@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-1e27ed6",
+                         "title":  "feat(builds): map Steam builds to source commits",
+                         "timestamp":  "2026-12-25T21:52:54Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-acc8325",
                          "title":  "feat: allow public build history without Steam sign-in",
                          "timestamp":  "2026-12-26T00:26:06Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-28T18:50:01Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-15173d6",
-                         "title":  "feat(wiki): show Guide story numbers, decree and independent Journey (#1192)",
-                         "timestamp":  "2026-12-29T01:09:03Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
