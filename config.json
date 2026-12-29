@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-7323163",
-                         "title":  "fix: keep playtest registration out of private build history",
-                         "timestamp":  "2026-12-26T02:02:18Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-ee36736",
                          "title":  "test: verify build commit message visibility",
                          "timestamp":  "2026-12-26T02:57:08Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-29T05:11:17Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-eee26d3",
+                         "title":  "Merge pull request #1201 from frostebite/fix/product-server-lists",
+                         "timestamp":  "2026-12-29T05:53:46Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
