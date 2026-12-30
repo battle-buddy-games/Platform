@@ -184,7 +184,7 @@
                          "title":  "fix(cinematic): provision idle task after successful platform deployment (#1208)",
                          "timestamp":  "2026-12-30T07:45:07Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
