@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-69dba17",
-                         "title":  "Merge pull request #1191 from frostebite/fix/towec-steam-directory",
-                         "timestamp":  "2026-12-28T18:50:01Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-15173d6",
                          "title":  "feat(wiki): show Guide story numbers, decree and independent Journey (#1192)",
                          "timestamp":  "2026-12-29T01:09:03Z",
@@ -183,6 +176,13 @@
                          "version":  "build-8fdfc25",
                          "title":  "Release build-06eb8ef: fix(guide): register Quality Program and match header ...",
                          "timestamp":  "2026-12-30T18:08:53Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
+                         "version":  "build-c3de655",
+                         "title":  "fix(repo-events): isolate failed writes and report dispatch outcomes",
+                         "timestamp":  "2026-12-30T19:11:10Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
