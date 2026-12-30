@@ -184,7 +184,7 @@
                          "title":  "Release build-1377b9e: Release build-b1ed058: feat(discord): share contributi...",
                          "timestamp":  "2026-12-30T06:36:32Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
