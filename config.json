@@ -184,7 +184,7 @@
                          "title":  "Release build-846695e: Run approved News Desk writer and reviewer assignments...",
                          "timestamp":  "2026-12-30T03:37:35Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
