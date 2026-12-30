@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-f2d906d",
-                         "title":  "Merge pull request #1186 from frostebite/fix/router-reload-lookup",
-                         "timestamp":  "2026-12-27T21:09:45Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-24e5080",
                          "title":  "Merge pull request #1187 from frostebite/fix/towec-lobby-presence",
                          "timestamp":  "2026-12-27T22:28:26Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-30T07:45:07Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-4dc24f5",
+                         "title":  "Release build-fad3612: fix(cinematic): provision idle task after successful p...",
+                         "timestamp":  "2026-12-30T12:07:12Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
