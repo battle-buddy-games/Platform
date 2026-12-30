@@ -184,7 +184,7 @@
                          "title":  "fix(deploy): read multiline palettes and recheck same-slot reload timeouts (#...",
                          "timestamp":  "2026-12-30T13:41:40Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
