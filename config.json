@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-e71dfd8",
+                         "title":  "chore: refresh playtime rollups more often",
+                         "timestamp":  "2026-12-26T15:48:43Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-74e7a56",
                          "title":  "Release build-e71dfd8: chore: refresh playtime rollups more often [skip ci]",
                          "timestamp":  "2026-12-26T19:41:53Z",
@@ -176,13 +183,6 @@
                          "version":  "build-4fda5e7",
                          "title":  "Merge pull request #1202 from frostebite/feat/community-event-servers",
                          "timestamp":  "2026-12-30T00:18:27Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-846695e",
-                         "title":  "Run approved News Desk writer and reviewer assignments as durable background ...",
-                         "timestamp":  "2026-12-30T01:42:38Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
