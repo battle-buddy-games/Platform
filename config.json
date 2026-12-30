@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-e614d92",
+                         "title":  "Merge pull request #1189 from frostebite/fix/towec-world-run-order",
+                         "timestamp":  "2026-12-28T00:34:01Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-c441948",
                          "title":  "Release build-e614d92: Merge pull request #1189 from frostebite/fix/towec-wor...",
                          "timestamp":  "2026-12-28T02:48:38Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2026-12-30T14:26:38Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-4a989fa",
-                         "title":  "fix(recording): install and run idle capture on Windows PowerShell 5.1 (#1212)",
-                         "timestamp":  "2026-12-30T16:14:15Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
