@@ -47,6 +47,20 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-69dba17",
+                         "title":  "Merge pull request #1191 from frostebite/fix/towec-steam-directory",
+                         "timestamp":  "2026-12-28T18:50:01Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-15173d6",
+                         "title":  "feat(wiki): show Guide story numbers, decree and independent Journey (#1192)",
+                         "timestamp":  "2026-12-29T01:09:03Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-743077a",
                          "title":  "Release build-15173d6: feat(wiki): show Guide story numbers, decree and indep...",
                          "timestamp":  "2026-12-29T01:54:58Z",
@@ -171,20 +185,6 @@
                          "timestamp":  "2026-12-30T18:08:53Z",
                          "environment":  "production",
                          "status":  "failed"
-                     },
-                     {
-                         "version":  "build-c3de655",
-                         "title":  "fix(repo-events): isolate failed writes and report dispatch outcomes",
-                         "timestamp":  "2026-12-30T19:11:10Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-6971092",
-                         "title":  "test(news): verify Discord approvals against the reviewed draft plan (#1214)",
-                         "timestamp":  "2026-12-30T20:14:01Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
