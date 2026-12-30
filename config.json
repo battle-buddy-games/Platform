@@ -184,7 +184,7 @@
                          "title":  "test(news): verify Discord approvals against the reviewed draft plan (#1214)",
                          "timestamp":  "2026-12-30T20:14:01Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
