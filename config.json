@@ -184,7 +184,7 @@
                          "title":  "Release build-fad3612: fix(cinematic): provision idle task after successful p...",
                          "timestamp":  "2026-12-30T12:07:12Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
