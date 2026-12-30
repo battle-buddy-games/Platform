@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-c743f39",
-                         "title":  "Merge pull request #1184 from frostebite/fix/towec-ci-world-health",
-                         "timestamp":  "2026-12-27T20:19:36Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-f2d906d",
                          "title":  "Merge pull request #1186 from frostebite/fix/router-reload-lookup",
                          "timestamp":  "2026-12-27T21:09:45Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-30T06:36:32Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-fad3612",
+                         "title":  "fix(cinematic): provision idle task after successful platform deployment (#1208)",
+                         "timestamp":  "2026-12-30T07:45:07Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
