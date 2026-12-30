@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-24e5080",
-                         "title":  "Merge pull request #1187 from frostebite/fix/towec-lobby-presence",
-                         "timestamp":  "2026-12-27T22:28:26Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-8e38644",
                          "title":  "Merge pull request #1188 from frostebite/fix/towec-sandbox-ticket",
                          "timestamp":  "2026-12-27T23:32:15Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-30T12:07:12Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-4b8cce4",
+                         "title":  "fix(deploy): read multiline palettes and recheck same-slot reload timeouts (#...",
+                         "timestamp":  "2026-12-30T13:41:40Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
