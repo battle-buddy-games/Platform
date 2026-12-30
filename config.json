@@ -184,7 +184,7 @@
                          "title":  "fix(repo-events): isolate failed writes and report dispatch outcomes",
                          "timestamp":  "2026-12-30T19:11:10Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
