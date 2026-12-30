@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-b20f8b3",
-                         "title":  "Release build-bcb7ff9: Release build-ee36736: test: verify build commit messa...",
-                         "timestamp":  "2026-12-26T14:59:54Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-e71dfd8",
                          "title":  "chore: refresh playtime rollups more often",
                          "timestamp":  "2026-12-26T15:48:43Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-29T22:42:35Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-4fda5e7",
+                         "title":  "Merge pull request #1202 from frostebite/feat/community-event-servers",
+                         "timestamp":  "2026-12-30T00:18:27Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
