@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-167f4a3",
-                         "title":  "Create news Weekly development heartbeat — 2026-12-14",
-                         "timestamp":  "2026-12-27T02:30:40Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-22d7ca2",
                          "title":  "Release build-167f4a3: Create news Weekly development heartbeat — 2026-12-14 ...",
                          "timestamp":  "2026-12-27T16:04:48Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-30T04:57:49Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-1377b9e",
+                         "title":  "Release build-b1ed058: feat(discord): share contribution grant checks between...",
+                         "timestamp":  "2026-12-30T06:11:26Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
