@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-8e38644",
+                         "title":  "Merge pull request #1188 from frostebite/fix/towec-sandbox-ticket",
+                         "timestamp":  "2026-12-27T23:32:15Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-e614d92",
                          "title":  "Merge pull request #1189 from frostebite/fix/towec-world-run-order",
                          "timestamp":  "2026-12-28T00:34:01Z",
@@ -176,13 +183,6 @@
                          "version":  "build-4b8cce4",
                          "title":  "fix(deploy): read multiline palettes and recheck same-slot reload timeouts (#...",
                          "timestamp":  "2026-12-30T13:41:40Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
-                         "version":  "build-58e1a9d",
-                         "title":  "fix(cd): fence stable candidates and prioritize foreground runner jobs (#1211)",
-                         "timestamp":  "2026-12-30T14:26:38Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
