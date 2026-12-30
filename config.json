@@ -184,7 +184,7 @@
                          "title":  "feat(discord): share contribution grant checks between modules and briefings",
                          "timestamp":  "2026-12-30T04:57:49Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
