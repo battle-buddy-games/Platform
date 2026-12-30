@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-743077a",
-                         "title":  "Release build-15173d6: feat(wiki): show Guide story numbers, decree and indep...",
-                         "timestamp":  "2026-12-29T01:54:58Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-ec68097",
                          "title":  "Merge pull request #1199 from frostebite/fix/late-world-recovery",
                          "timestamp":  "2026-12-29T05:11:17Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-30T20:14:01Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-9e7f1b1",
+                         "title":  "Bind Area of Operations SDK tickets to the SDK runtime identity (#1217)",
+                         "timestamp":  "2026-12-30T22:25:32Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
