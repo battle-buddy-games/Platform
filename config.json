@@ -184,7 +184,7 @@
                          "title":  "Release build-06eb8ef: fix(guide): register Quality Program and match header ...",
                          "timestamp":  "2026-12-30T18:08:53Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
