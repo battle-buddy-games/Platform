@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-fa3197c",
-                         "title":  "Release build-74e7a56: Release build-e71dfd8: chore: refresh playtime rollups...",
-                         "timestamp":  "2026-12-26T23:07:48Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-167f4a3",
                          "title":  "Create news Weekly development heartbeat — 2026-12-14",
                          "timestamp":  "2026-12-27T02:30:40Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-30T03:37:35Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-b1ed058",
+                         "title":  "feat(discord): share contribution grant checks between modules and briefings",
+                         "timestamp":  "2026-12-30T04:57:49Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
