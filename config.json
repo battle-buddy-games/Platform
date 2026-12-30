@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-86c7b15",
-                         "title":  "Merge pull request #1190 from frostebite/fix/ec-steam-server-runtime",
-                         "timestamp":  "2026-12-28T17:29:00Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-69dba17",
                          "title":  "Merge pull request #1191 from frostebite/fix/towec-steam-directory",
                          "timestamp":  "2026-12-28T18:50:01Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-30T17:17:56Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-8fdfc25",
+                         "title":  "Release build-06eb8ef: fix(guide): register Quality Program and match header ...",
+                         "timestamp":  "2026-12-30T18:08:53Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
