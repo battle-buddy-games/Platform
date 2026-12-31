@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-ec68097",
-                         "title":  "Merge pull request #1199 from frostebite/fix/late-world-recovery",
-                         "timestamp":  "2026-12-29T05:11:17Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-eee26d3",
                          "title":  "Merge pull request #1201 from frostebite/fix/product-server-lists",
                          "timestamp":  "2026-12-29T05:53:46Z",
@@ -183,6 +176,13 @@
                          "version":  "build-9e7f1b1",
                          "title":  "Bind Area of Operations SDK tickets to the SDK runtime identity (#1217)",
                          "timestamp":  "2026-12-30T22:25:32Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-98dbe12",
+                         "title":  "Require app-bound Steam sessions and live player provenance for candidate cre...",
+                         "timestamp":  "2026-12-30T23:21:21Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
