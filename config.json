@@ -184,7 +184,7 @@
                          "title":  "Release build-17d4fd5: Release build-c75c980: Index GameClient sandbox workfl...",
                          "timestamp":  "2026-12-31T19:50:26Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
