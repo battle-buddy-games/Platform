@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-f184ba2",
+                         "title":  "Create news TurnOfWar/endless-crusade: balance changes in build 272",
+                         "timestamp":  "2026-12-29T18:22:15Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-8f098bc",
                          "title":  "Release build-f184ba2: Create news TurnOfWar/endless-crusade: balance changes...",
                          "timestamp":  "2026-12-29T22:42:35Z",
@@ -176,13 +183,6 @@
                          "version":  "build-1729787",
                          "title":  "feat(playtest): include daily playtest activity in the builds feed",
                          "timestamp":  "2026-12-31T00:49:17Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-743f960",
-                         "title":  "fix(modding): direct artists to Workshop for model preview (#1221)",
-                         "timestamp":  "2026-12-31T03:58:49Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
