@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-8f098bc",
+                         "title":  "Release build-f184ba2: Create news TurnOfWar/endless-crusade: balance changes...",
+                         "timestamp":  "2026-12-29T22:42:35Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-4fda5e7",
                          "title":  "Merge pull request #1202 from frostebite/feat/community-event-servers",
                          "timestamp":  "2026-12-30T00:18:27Z",
@@ -176,13 +183,6 @@
                          "version":  "build-743f960",
                          "title":  "fix(modding): direct artists to Workshop for model preview (#1221)",
                          "timestamp":  "2026-12-31T03:58:49Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-a3c523a",
-                         "title":  "feat(workshop): persist private model and terrain snapshots with explicit sha...",
-                         "timestamp":  "2026-12-31T05:27:15Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
