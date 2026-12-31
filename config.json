@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-e18d5fc",
-                         "title":  "Release build-846695e: Run approved News Desk writer and reviewer assignments...",
-                         "timestamp":  "2026-12-30T03:37:35Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-b1ed058",
                          "title":  "feat(discord): share contribution grant checks between modules and briefings",
                          "timestamp":  "2026-12-30T04:57:49Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-31T09:06:05Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-80df691",
+                         "title":  "Release build-7df0f8d: Preserve replacement GameControl sessions across late ...",
+                         "timestamp":  "2026-12-31T09:46:05Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
