@@ -184,7 +184,7 @@
                          "title":  "Release build-7df0f8d: Preserve replacement GameControl sessions across late ...",
                          "timestamp":  "2026-12-31T09:46:05Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
