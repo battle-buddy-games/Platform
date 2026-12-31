@@ -184,7 +184,7 @@
                          "title":  "Require app-bound Steam sessions and live player provenance for candidate cre...",
                          "timestamp":  "2026-12-30T23:21:21Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
