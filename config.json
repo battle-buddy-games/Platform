@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-eee26d3",
+                         "title":  "Merge pull request #1201 from frostebite/fix/product-server-lists",
+                         "timestamp":  "2026-12-29T05:53:46Z",
+                         "environment":  "production",
+                         "status":  "deploying"
+                     },
+                     {
                          "version":  "build-f184ba2",
                          "title":  "Create news TurnOfWar/endless-crusade: balance changes in build 272",
                          "timestamp":  "2026-12-29T18:22:15Z",
@@ -176,13 +183,6 @@
                          "version":  "build-98dbe12",
                          "title":  "Require app-bound Steam sessions and live player provenance for candidate cre...",
                          "timestamp":  "2026-12-30T23:21:21Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-1729787",
-                         "title":  "feat(playtest): include daily playtest activity in the builds feed",
-                         "timestamp":  "2026-12-31T00:49:17Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
