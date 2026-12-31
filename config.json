@@ -184,7 +184,7 @@
                          "title":  "Release build-c75c980: Index GameClient sandbox workflows in the deployed SDK...",
                          "timestamp":  "2026-12-31T15:10:27Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
