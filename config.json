@@ -184,7 +184,7 @@
                          "title":  "Index GameClient sandbox workflows in the deployed SDK bundle (#1229)",
                          "timestamp":  "2026-12-31T10:14:37Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
