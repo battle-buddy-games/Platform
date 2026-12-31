@@ -184,7 +184,7 @@
                          "title":  "feat(cinematic): review terrain beats and track packaged Short coverage (#1227)",
                          "timestamp":  "2026-12-31T07:09:20Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "failed"
                      }
                  ]
 }
