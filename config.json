@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-4fda5e7",
-                         "title":  "Merge pull request #1202 from frostebite/feat/community-event-servers",
-                         "timestamp":  "2026-12-30T00:18:27Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-846695e",
                          "title":  "Run approved News Desk writer and reviewer assignments as durable background ...",
                          "timestamp":  "2026-12-30T01:42:38Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2026-12-31T05:27:15Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-2abc49b",
+                         "title":  "feat(cinematic): review terrain beats and track packaged Short coverage (#1227)",
+                         "timestamp":  "2026-12-31T07:09:20Z",
+                         "environment":  "production",
+                         "status":  "deploying"
                      }
                  ]
 }
