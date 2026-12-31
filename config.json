@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-b1ed058",
+                         "title":  "feat(discord): share contribution grant checks between modules and briefings",
+                         "timestamp":  "2026-12-30T04:57:49Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-1377b9e",
                          "title":  "Release build-b1ed058: feat(discord): share contribution grant checks between...",
                          "timestamp":  "2026-12-30T06:11:26Z",
@@ -176,13 +183,6 @@
                          "version":  "build-80df691",
                          "title":  "Release build-7df0f8d: Preserve replacement GameControl sessions across late ...",
                          "timestamp":  "2026-12-31T09:46:05Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-c75c980",
-                         "title":  "Index GameClient sandbox workflows in the deployed SDK bundle (#1229)",
-                         "timestamp":  "2026-12-31T10:14:37Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
