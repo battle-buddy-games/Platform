@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-4b8cce4",
+                         "title":  "fix(deploy): read multiline palettes and recheck same-slot reload timeouts (#...",
+                         "timestamp":  "2026-12-30T13:41:40Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-58e1a9d",
                          "title":  "fix(cd): fence stable candidates and prioritize foreground runner jobs (#1211)",
                          "timestamp":  "2026-12-30T14:26:38Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2027-01-01T08:20:51Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-34e03cb",
-                         "title":  "Release build-912567c: Release build-7fcb1ea: Create news Daily development h...",
-                         "timestamp":  "2027-01-01T16:55:25Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
