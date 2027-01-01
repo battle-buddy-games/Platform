@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-4dc24f5",
+                         "title":  "Release build-fad3612: fix(cinematic): provision idle task after successful p...",
+                         "timestamp":  "2026-12-30T12:07:12Z",
+                         "environment":  "production",
+                         "status":  "failed"
+                     },
+                     {
                          "version":  "build-4b8cce4",
                          "title":  "fix(deploy): read multiline palettes and recheck same-slot reload timeouts (#...",
                          "timestamp":  "2026-12-30T13:41:40Z",
@@ -178,13 +185,6 @@
                          "timestamp":  "2027-01-01T05:48:34Z",
                          "environment":  "production",
                          "status":  "deployed"
-                     },
-                     {
-                         "version":  "build-912567c",
-                         "title":  "Release build-7fcb1ea: Create news Daily development heartbeat — 2026-12-31 [...",
-                         "timestamp":  "2027-01-01T08:20:51Z",
-                         "environment":  "production",
-                         "status":  "deploying"
                      }
                  ]
 }
