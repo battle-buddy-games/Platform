@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-fad3612",
-                         "title":  "fix(cinematic): provision idle task after successful platform deployment (#1208)",
-                         "timestamp":  "2026-12-30T07:45:07Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-4dc24f5",
                          "title":  "Release build-fad3612: fix(cinematic): provision idle task after successful p...",
                          "timestamp":  "2026-12-30T12:07:12Z",
@@ -183,6 +176,13 @@
                          "version":  "build-6ed595b",
                          "title":  "Release build-17d4fd5: Release build-c75c980: Index GameClient sandbox workfl...",
                          "timestamp":  "2026-12-31T19:50:26Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-7fcb1ea",
+                         "title":  "Create news Daily development heartbeat — 2026-12-31",
+                         "timestamp":  "2027-01-01T05:48:34Z",
                          "environment":  "production",
                          "status":  "deployed"
                      }
