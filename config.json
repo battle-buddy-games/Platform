@@ -184,7 +184,7 @@
                          "title":  "Release build-912567c: Release build-7fcb1ea: Create news Daily development h...",
                          "timestamp":  "2027-01-01T16:55:25Z",
                          "environment":  "production",
-                         "status":  "deploying"
+                         "status":  "deployed"
                      }
                  ]
 }
