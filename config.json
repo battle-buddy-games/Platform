@@ -47,6 +47,13 @@
                           ],
     "releases":  [
                      {
+                         "version":  "build-9e7f1b1",
+                         "title":  "Bind Area of Operations SDK tickets to the SDK runtime identity (#1217)",
+                         "timestamp":  "2026-12-30T22:25:32Z",
+                         "environment":  "production",
+                         "status":  "deployed"
+                     },
+                     {
                          "version":  "build-98dbe12",
                          "title":  "Require app-bound Steam sessions and live player provenance for candidate cre...",
                          "timestamp":  "2026-12-30T23:21:21Z",
@@ -176,13 +183,6 @@
                          "version":  "build-dca03af",
                          "title":  "Release build-233d49c: Keep shared worlds available through slow startups and...",
                          "timestamp":  "2027-01-02T05:36:47Z",
-                         "environment":  "production",
-                         "status":  "deploying"
-                     },
-                     {
-                         "version":  "build-df1775d",
-                         "title":  "Release build-dca03af: Release build-233d49c: Keep shared worlds available th...",
-                         "timestamp":  "2027-01-02T13:17:14Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
