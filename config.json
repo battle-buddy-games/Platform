@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-6971092",
-                         "title":  "test(news): verify Discord approvals against the reviewed draft plan (#1214)",
-                         "timestamp":  "2026-12-30T20:14:01Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-9e7f1b1",
                          "title":  "Bind Area of Operations SDK tickets to the SDK runtime identity (#1217)",
                          "timestamp":  "2026-12-30T22:25:32Z",
@@ -183,6 +176,13 @@
                          "version":  "build-233d49c",
                          "title":  "Keep shared worlds available through slow startups and checkpoint contention ...",
                          "timestamp":  "2027-01-02T04:09:25Z",
+                         "environment":  "production",
+                         "status":  "deploying"
+                     },
+                     {
+                         "version":  "build-dca03af",
+                         "title":  "Release build-233d49c: Keep shared worlds available through slow startups and...",
+                         "timestamp":  "2027-01-02T05:36:47Z",
                          "environment":  "production",
                          "status":  "deploying"
                      }
