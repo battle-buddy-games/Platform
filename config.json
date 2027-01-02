@@ -184,7 +184,7 @@
                          "title":  "Release build-0c9c6fb: Release build-6d36eca: Release build-34e03cb: Release ...",
                          "timestamp":  "2027-01-02T00:16:04Z",
                          "environment":  "production",
-                         "status":  "failed"
+                         "status":  "deploying"
                      }
                  ]
 }
