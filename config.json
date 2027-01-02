@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-8fdfc25",
-                         "title":  "Release build-06eb8ef: fix(guide): register Quality Program and match header ...",
-                         "timestamp":  "2026-12-30T18:08:53Z",
-                         "environment":  "production",
-                         "status":  "failed"
-                     },
-                     {
                          "version":  "build-c3de655",
                          "title":  "fix(repo-events): isolate failed writes and report dispatch outcomes",
                          "timestamp":  "2026-12-30T19:11:10Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2027-01-02T00:16:04Z",
                          "environment":  "production",
                          "status":  "failed"
+                     },
+                     {
+                         "version":  "build-dc03f29",
+                         "title":  "Release build-5f06265: Release build-0c9c6fb: Release build-6d36eca: Release ...",
+                         "timestamp":  "2027-01-02T02:59:23Z",
+                         "environment":  "production",
+                         "status":  "deployed"
                      }
                  ]
 }
