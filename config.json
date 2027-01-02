@@ -47,13 +47,6 @@
                           ],
     "releases":  [
                      {
-                         "version":  "build-c3de655",
-                         "title":  "fix(repo-events): isolate failed writes and report dispatch outcomes",
-                         "timestamp":  "2026-12-30T19:11:10Z",
-                         "environment":  "production",
-                         "status":  "deployed"
-                     },
-                     {
                          "version":  "build-6971092",
                          "title":  "test(news): verify Discord approvals against the reviewed draft plan (#1214)",
                          "timestamp":  "2026-12-30T20:14:01Z",
@@ -185,6 +178,13 @@
                          "timestamp":  "2027-01-02T02:59:23Z",
                          "environment":  "production",
                          "status":  "deployed"
+                     },
+                     {
+                         "version":  "build-233d49c",
+                         "title":  "Keep shared worlds available through slow startups and checkpoint contention ...",
+                         "timestamp":  "2027-01-02T04:09:25Z",
+                         "environment":  "production",
+                         "status":  "failed"
                      }
                  ]
 }
